@@ -1,0 +1,2872 @@
+{
+  "usermaincz": {
+    "zh": "主角",
+    "en": "Player",
+    "ja": "主人公"
+  },
+  "usermain0": {
+    "zh": "主角",
+    "en": "Player",
+    "ja": "主人公"
+  },
+  "useryz1": {
+    "zh": "主角",
+    "en": "Player",
+    "ja": "主人公"
+  },
+  "usermainyz1": {
+    "zh": "主角",
+    "en": "Player",
+    "ja": "主人公"
+  },
+  "usermainyz2": {
+    "zh": "主角",
+    "en": "Player",
+    "ja": "主人公"
+  },
+  "usermainyz3": {
+    "zh": "主角",
+    "en": "Player",
+    "ja": "主人公"
+  },
+  "usermainwsj1": {
+    "zh": "主角",
+    "en": "Player",
+    "ja": "主人公"
+  },
+  "usermainwsj2": {
+    "zh": "主角",
+    "en": "Player",
+    "ja": "主人公"
+  },
+  "usermainwsj3": {
+    "zh": "主角",
+    "en": "Player",
+    "ja": "主人公"
+  },
+  "usercj1": {
+    "zh": "主角",
+    "en": "Player",
+    "ja": "主人公"
+  },
+  "useryy0": {
+    "zh": "主角",
+    "en": "Player",
+    "ja": "主人公"
+  },
+  "userur": {
+    "zh": "主角",
+    "en": "Player",
+    "ja": "主人公"
+  },
+  "userhs": {
+    "zh": "主角",
+    "en": "Player",
+    "ja": "主人公"
+  },
+  "userdgf": {
+    "zh": "主角",
+    "en": "Player",
+    "ja": "主人公"
+  },
+  "userwsj2": {
+    "zh": "主角",
+    "en": "Player",
+    "ja": "主人公"
+  },
+  "usersd": {
+    "zh": "主角",
+    "en": "Player",
+    "ja": "主人公"
+  },
+  "usercjxn": {
+    "zh": "主角",
+    "en": "Player",
+    "ja": "主人公"
+  },
+  "userzdts": {
+    "zh": "主角",
+    "en": "Player",
+    "ja": "主人公"
+  },
+  "usernp": {
+    "zh": "主角",
+    "en": "Player",
+    "ja": "主人公"
+  },
+  "usergej": {
+    "zh": "主角",
+    "en": "Player",
+    "ja": "主人公"
+  },
+  "usersdsz": {
+    "zh": "主角",
+    "en": "Player",
+    "ja": "主人公"
+  },
+  "usercjxl": {
+    "zh": "主角",
+    "en": "Player",
+    "ja": "主人公"
+  },
+  "usersylq": {
+    "zh": "主角",
+    "en": "Player",
+    "ja": "主人公"
+  },
+  "userwsj3": {
+    "zh": "主角",
+    "en": "Player",
+    "ja": "主人公"
+  },
+  "usersd2023": {
+    "zh": "主角",
+    "en": "Player",
+    "ja": "主人公"
+  },
+  "usercj2023": {
+    "zh": "主角",
+    "en": "Player",
+    "ja": "主人公"
+  },
+  "userwsj2024": {
+    "zh": "主角",
+    "en": "Player",
+    "ja": "主人公"
+  },
+  "usersdxl": {
+    "zh": "主角",
+    "en": "Player",
+    "ja": "主人公"
+  },
+  "usercj2024": {
+    "zh": "主角",
+    "en": "Player",
+    "ja": "主人公"
+  },
+  "userurplus": {
+    "zh": "主角",
+    "en": "Player",
+    "ja": "主人公"
+  },
+  "usermr": {
+    "zh": "主角",
+    "en": "Player",
+    "ja": "主人公"
+  },
+  "usercshs": {
+    "zh": "主角",
+    "en": "Player",
+    "ja": "主人公"
+  },
+  "mdscz": {
+    "zh": "美杜莎",
+    "en": "Medusa",
+    "ja": "メデューサ"
+  },
+  "mds0": {
+    "zh": "美杜莎",
+    "en": "Medusa",
+    "ja": "メデューサ"
+  },
+  "mds1": {
+    "zh": "美杜莎",
+    "en": "Medusa",
+    "ja": "メデューサ"
+  },
+  "mds2": {
+    "zh": "美杜莎",
+    "en": "Medusa",
+    "ja": "メデューサ"
+  },
+  "mdsyz1": {
+    "zh": "美杜莎",
+    "en": "Medusa",
+    "ja": "メデューサ"
+  },
+  "bsdcz": {
+    "zh": "波塞冬",
+    "en": "Poseidon",
+    "ja": "ポセイドン"
+  },
+  "bsd0": {
+    "zh": "波塞冬",
+    "en": "Poseidon",
+    "ja": "ポセイドン"
+  },
+  "bsd1": {
+    "zh": "波塞冬",
+    "en": "Poseidon",
+    "ja": "ポセイドン"
+  },
+  "bsd2": {
+    "zh": "波塞冬",
+    "en": "Poseidon",
+    "ja": "ポセイドン"
+  },
+  "bsdyz1": {
+    "zh": "波塞冬",
+    "en": "Poseidon",
+    "ja": "ポセイドン"
+  },
+  "lxfcz": {
+    "zh": "圣女贞德",
+    "en": "Jeanne d'Arc",
+    "ja": "ジャンヌ・ダルク"
+  },
+  "lxf0": {
+    "zh": "圣女贞德",
+    "en": "Jeanne d'Arc",
+    "ja": "ジャンヌ・ダルク"
+  },
+  "lxf1": {
+    "zh": "圣女贞德",
+    "en": "Jeanne d'Arc",
+    "ja": "ジャンヌ・ダルク"
+  },
+  "lxf2": {
+    "zh": "圣女贞德",
+    "en": "Jeanne d'Arc",
+    "ja": "ジャンヌ・ダルク"
+  },
+  "lxfyz1": {
+    "zh": "圣女贞德",
+    "en": "Jeanne d'Arc",
+    "ja": "ジャンヌ・ダルク"
+  },
+  "ycz": {
+    "zh": "海妖",
+    "en": "Siren",
+    "ja": "セイレーン"
+  },
+  "y0": {
+    "zh": "海妖",
+    "en": "Siren",
+    "ja": "セイレーン"
+  },
+  "y1": {
+    "zh": "海妖",
+    "en": "Siren",
+    "ja": "セイレーン"
+  },
+  "y2": {
+    "zh": "海妖",
+    "en": "Siren",
+    "ja": "セイレーン"
+  },
+  "nfdscz": {
+    "zh": "奈芙蒂斯",
+    "en": "Nephthys",
+    "ja": "ネフティス"
+  },
+  "nfds0": {
+    "zh": "奈芙蒂斯",
+    "en": "Nephthys",
+    "ja": "ネフティス"
+  },
+  "nfds1": {
+    "zh": "奈芙蒂斯",
+    "en": "Nephthys",
+    "ja": "ネフティス"
+  },
+  "nfds2": {
+    "zh": "奈芙蒂斯",
+    "en": "Nephthys",
+    "ja": "ネフティス"
+  },
+  "nfdsyz1": {
+    "zh": "奈芙蒂斯",
+    "en": "Nephthys",
+    "ja": "ネフティス"
+  },
+  "yyjzcz": {
+    "zh": "月夜见尊",
+    "en": "Tsukuyomi",
+    "ja": "ツクヨミ"
+  },
+  "yyjz0": {
+    "zh": "月夜见尊",
+    "en": "Tsukuyomi",
+    "ja": "ツクヨミ"
+  },
+  "yyjz1": {
+    "zh": "月夜见尊",
+    "en": "Tsukuyomi",
+    "ja": "ツクヨミ"
+  },
+  "yyjz2": {
+    "zh": "月夜见尊",
+    "en": "Tsukuyomi",
+    "ja": "ツクヨミ"
+  },
+  "xncz": {
+    "zh": "熊女",
+    "en": "Ungnyeo",
+    "ja": "ウンニョ"
+  },
+  "xn0": {
+    "zh": "熊女",
+    "en": "Ungnyeo",
+    "ja": "ウンニョ"
+  },
+  "xn1": {
+    "zh": "熊女",
+    "en": "Ungnyeo",
+    "ja": "ウンニョ"
+  },
+  "xn2": {
+    "zh": "熊女",
+    "en": "Ungnyeo",
+    "ja": "ウンニョ"
+  },
+  "sncz": {
+    "zh": "神农",
+    "en": "Shennong",
+    "ja": "神農"
+  },
+  "sn0": {
+    "zh": "神农",
+    "en": "Shennong",
+    "ja": "神農"
+  },
+  "sn1": {
+    "zh": "神农",
+    "en": "Shennong",
+    "ja": "神農"
+  },
+  "sn2": {
+    "zh": "神农",
+    "en": "Shennong",
+    "ja": "神農"
+  },
+  "gbcz": {
+    "zh": "盖布",
+    "en": "Geb",
+    "ja": "ゲブ"
+  },
+  "gb0": {
+    "zh": "盖布",
+    "en": "Geb",
+    "ja": "ゲブ"
+  },
+  "gb1": {
+    "zh": "盖布",
+    "en": "Geb",
+    "ja": "ゲブ"
+  },
+  "gb2": {
+    "zh": "盖布",
+    "en": "Geb",
+    "ja": "ゲブ"
+  },
+  "gbyz1": {
+    "zh": "盖布",
+    "en": "Geb",
+    "ja": "ゲブ"
+  },
+  "nblscz": {
+    "zh": "莉莉丝",
+    "en": "Lilith",
+    "ja": "リリス"
+  },
+  "nbls0": {
+    "zh": "莉莉丝",
+    "en": "Lilith",
+    "ja": "リリス"
+  },
+  "nbls1": {
+    "zh": "莉莉丝",
+    "en": "Lilith",
+    "ja": "リリス"
+  },
+  "nblsyz1": {
+    "zh": "莉莉丝",
+    "en": "Lilith",
+    "ja": "リリス"
+  },
+  "ntcz": {
+    "zh": "努特",
+    "en": "Nuit",
+    "ja": "ヌト"
+  },
+  "nt0": {
+    "zh": "努特",
+    "en": "Nuit",
+    "ja": "ヌト"
+  },
+  "nt1": {
+    "zh": "努特",
+    "en": "Nuit",
+    "ja": "ヌト"
+  },
+  "nt2": {
+    "zh": "努特",
+    "en": "Nuit",
+    "ja": "ヌト"
+  },
+  "ntyz1": {
+    "zh": "努特",
+    "en": "Nuit",
+    "ja": "ヌト"
+  },
+  "gycz": {
+    "zh": "盖亚",
+    "en": "Gaia",
+    "ja": "ガイア"
+  },
+  "gy0": {
+    "zh": "盖亚",
+    "en": "Gaia",
+    "ja": "ガイア"
+  },
+  "gy1": {
+    "zh": "盖亚",
+    "en": "Gaia",
+    "ja": "ガイア"
+  },
+  "gy2": {
+    "zh": "盖亚",
+    "en": "Gaia",
+    "ja": "ガイア"
+  },
+  "gyyz1": {
+    "zh": "盖亚",
+    "en": "Gaia",
+    "ja": "ガイア"
+  },
+  "pdlcz": {
+    "zh": "潘多拉",
+    "en": "Pandora",
+    "ja": "パンドラ"
+  },
+  "pdl0": {
+    "zh": "潘多拉",
+    "en": "Pandora",
+    "ja": "パンドラ"
+  },
+  "pdl1": {
+    "zh": "潘多拉",
+    "en": "Pandora",
+    "ja": "パンドラ"
+  },
+  "pdl2": {
+    "zh": "潘多拉",
+    "en": "Pandora",
+    "ja": "パンドラ"
+  },
+  "pdlyz1": {
+    "zh": "潘多拉",
+    "en": "Pandora",
+    "ja": "パンドラ"
+  },
+  "nkcz": {
+    "zh": "尼刻",
+    "en": "Nike",
+    "ja": "ニケ"
+  },
+  "nk0": {
+    "zh": "尼刻",
+    "en": "Nike",
+    "ja": "ニケ"
+  },
+  "nk1": {
+    "zh": "尼刻",
+    "en": "Nike",
+    "ja": "ニケ"
+  },
+  "nk2": {
+    "zh": "尼刻",
+    "en": "Nike",
+    "ja": "ニケ"
+  },
+  "ydcz": {
+    "zh": "伊敦",
+    "en": "Idun",
+    "ja": "イズン"
+  },
+  "yd0": {
+    "zh": "伊敦",
+    "en": "Idun",
+    "ja": "イズン"
+  },
+  "yd1": {
+    "zh": "伊敦",
+    "en": "Idun",
+    "ja": "イズン"
+  },
+  "yd2": {
+    "zh": "伊敦",
+    "en": "Idun",
+    "ja": "イズン"
+  },
+  "ydyz1": {
+    "zh": "伊敦",
+    "en": "Idun",
+    "ja": "イズン"
+  },
+  "wejlcz": {
+    "zh": "瓦尔基里",
+    "en": "Valkyrie",
+    "ja": "ワルキューレ"
+  },
+  "wejl0": {
+    "zh": "瓦尔基里",
+    "en": "Valkyrie",
+    "ja": "ワルキューレ"
+  },
+  "wejl1": {
+    "zh": "瓦尔基里",
+    "en": "Valkyrie",
+    "ja": "ワルキューレ"
+  },
+  "wejl2": {
+    "zh": "瓦尔基里",
+    "en": "Valkyrie",
+    "ja": "ワルキューレ"
+  },
+  "wejlyz1": {
+    "zh": "瓦尔基里",
+    "en": "Valkyrie",
+    "ja": "ワルキューレ"
+  },
+  "lfecz": {
+    "zh": "拉斐尔",
+    "en": "Raphael",
+    "ja": "ラファエル"
+  },
+  "lfe0": {
+    "zh": "拉斐尔",
+    "en": "Raphael",
+    "ja": "ラファエル"
+  },
+  "lfe1": {
+    "zh": "拉斐尔",
+    "en": "Raphael",
+    "ja": "ラファエル"
+  },
+  "lfe2": {
+    "zh": "拉斐尔",
+    "en": "Raphael",
+    "ja": "ラファエル"
+  },
+  "mntlscz": {
+    "zh": "米若陶洛斯",
+    "en": "Minotaur",
+    "ja": "ミノタウロス"
+  },
+  "mntls0": {
+    "zh": "米若陶洛斯",
+    "en": "Minotaur",
+    "ja": "ミノタウロス"
+  },
+  "mntls1": {
+    "zh": "米若陶洛斯",
+    "en": "Minotaur",
+    "ja": "ミノタウロス"
+  },
+  "mntls2": {
+    "zh": "米若陶洛斯",
+    "en": "Minotaur",
+    "ja": "ミノタウロス"
+  },
+  "nmxscz": {
+    "zh": "涅墨西斯",
+    "en": "Nemesis",
+    "ja": "ネメシス"
+  },
+  "nmxs0": {
+    "zh": "涅墨西斯",
+    "en": "Nemesis",
+    "ja": "ネメシス"
+  },
+  "nmxs1": {
+    "zh": "涅墨西斯",
+    "en": "Nemesis",
+    "ja": "ネメシス"
+  },
+  "nmxs2": {
+    "zh": "涅墨西斯",
+    "en": "Nemesis",
+    "ja": "ネメシス"
+  },
+  "nmxsyz": {
+    "zh": "涅墨西斯",
+    "en": "Nemesis",
+    "ja": "ネメシス"
+  },
+  "mscz": {
+    "zh": "缪斯",
+    "en": "Muse",
+    "ja": "ムーサ"
+  },
+  "ms0": {
+    "zh": "缪斯",
+    "en": "Muse",
+    "ja": "ムーサ"
+  },
+  "ms1": {
+    "zh": "缪斯",
+    "en": "Muse",
+    "ja": "ムーサ"
+  },
+  "ms2": {
+    "zh": "缪斯",
+    "en": "Muse",
+    "ja": "ムーサ"
+  },
+  "msyz1": {
+    "zh": "缪斯",
+    "en": "Muse",
+    "ja": "ムーサ"
+  },
+  "yxscz": {
+    "zh": "伊利斯",
+    "en": "Iris",
+    "ja": "エリス"
+  },
+  "yxs0": {
+    "zh": "伊利斯",
+    "en": "Iris",
+    "ja": "エリス"
+  },
+  "yxs1": {
+    "zh": "伊利斯",
+    "en": "Iris",
+    "ja": "エリス"
+  },
+  "yxs2": {
+    "zh": "伊利斯",
+    "en": "Iris",
+    "ja": "エリス"
+  },
+  "blddcz": {
+    "zh": "薇儿丹蒂",
+    "en": "Verdandi",
+    "ja": "ヴェルダンディ"
+  },
+  "bldd0": {
+    "zh": "薇儿丹蒂",
+    "en": "Verdandi",
+    "ja": "ヴェルダンディ"
+  },
+  "bldd2": {
+    "zh": "薇儿丹蒂",
+    "en": "Verdandi",
+    "ja": "ヴェルダンディ"
+  },
+  "bldd1": {
+    "zh": "薇儿丹蒂",
+    "en": "Verdandi",
+    "ja": "ヴェルダンディ"
+  },
+  "xfcz": {
+    "zh": "希芙",
+    "en": "Sif",
+    "ja": "シフ"
+  },
+  "xf0": {
+    "zh": "希芙",
+    "en": "Sif",
+    "ja": "シフ"
+  },
+  "xf1": {
+    "zh": "希芙",
+    "en": "Sif",
+    "ja": "シフ"
+  },
+  "xf2": {
+    "zh": "希芙",
+    "en": "Sif",
+    "ja": "シフ"
+  },
+  "xfyz1": {
+    "zh": "希芙",
+    "en": "Sif",
+    "ja": "シフ"
+  },
+  "llscz": {
+    "zh": "路西法",
+    "en": "Lucifer",
+    "ja": "ルシファー"
+  },
+  "lls0": {
+    "zh": "路西法",
+    "en": "Lucifer",
+    "ja": "ルシファー"
+  },
+  "lls1": {
+    "zh": "路西法",
+    "en": "Lucifer",
+    "ja": "ルシファー"
+  },
+  "lls2": {
+    "zh": "路西法",
+    "en": "Lucifer",
+    "ja": "ルシファー"
+  },
+  "llsyz1": {
+    "zh": "路西法",
+    "en": "Lucifer",
+    "ja": "ルシファー"
+  },
+  "lhfrcz": {
+    "zh": "女娲",
+    "en": "Nuwa",
+    "ja": "女媧"
+  },
+  "lhfr0": {
+    "zh": "女娲",
+    "en": "Nuwa",
+    "ja": "女媧"
+  },
+  "lhfr1": {
+    "zh": "女娲",
+    "en": "Nuwa",
+    "ja": "女媧"
+  },
+  "lhfr2": {
+    "zh": "女娲",
+    "en": "Nuwa",
+    "ja": "女媧"
+  },
+  "lhfr3": {
+    "zh": "女娲",
+    "en": "Nuwa",
+    "ja": "女媧"
+  },
+  "lhfr4": {
+    "zh": "女娲",
+    "en": "Nuwa",
+    "ja": "女媧"
+  },
+  "lhfryz1": {
+    "zh": "女娲",
+    "en": "Nuwa",
+    "ja": "女媧"
+  },
+  "fxcz": {
+    "zh": "伏羲",
+    "en": "Fuxi",
+    "ja": "伏羲"
+  },
+  "fx0": {
+    "zh": "伏羲",
+    "en": "Fuxi",
+    "ja": "伏羲"
+  },
+  "fx1": {
+    "zh": "伏羲",
+    "en": "Fuxi",
+    "ja": "伏羲"
+  },
+  "fx2": {
+    "zh": "伏羲",
+    "en": "Fuxi",
+    "ja": "伏羲"
+  },
+  "fxyz": {
+    "zh": "伏羲",
+    "en": "Fuxi",
+    "ja": "伏羲"
+  },
+  "xwmcz": {
+    "zh": "西王母",
+    "en": "Xiwangmu",
+    "ja": "西王母"
+  },
+  "xwm0": {
+    "zh": "西王母",
+    "en": "Xiwangmu",
+    "ja": "西王母"
+  },
+  "xwm1": {
+    "zh": "西王母",
+    "en": "Xiwangmu",
+    "ja": "西王母"
+  },
+  "xwm2": {
+    "zh": "西王母",
+    "en": "Xiwangmu",
+    "ja": "西王母"
+  },
+  "blgzcz": {
+    "zh": "巴里公主",
+    "en": "Princess Bari",
+    "ja": "バリ姫"
+  },
+  "blgz0": {
+    "zh": "巴里公主",
+    "en": "Princess Bari",
+    "ja": "バリ姫"
+  },
+  "blgz1": {
+    "zh": "巴里公主",
+    "en": "Princess Bari",
+    "ja": "バリ姫"
+  },
+  "blgz2": {
+    "zh": "巴里公主",
+    "en": "Princess Bari",
+    "ja": "バリ姫"
+  },
+  "blgzyz1": {
+    "zh": "巴里公主",
+    "en": "Princess Bari",
+    "ja": "バリ姫"
+  },
+  "appcz": {
+    "zh": "阿佩普",
+    "en": "Apep",
+    "ja": "アペプ"
+  },
+  "app0": {
+    "zh": "阿佩普",
+    "en": "Apep",
+    "ja": "アペプ"
+  },
+  "app1": {
+    "zh": "阿佩普",
+    "en": "Apep",
+    "ja": "アペプ"
+  },
+  "app2": {
+    "zh": "阿佩普",
+    "en": "Apep",
+    "ja": "アペプ"
+  },
+  "wlcz": {
+    "zh": "加百列",
+    "en": "Gabriel",
+    "ja": "ガブリエル"
+  },
+  "wl0": {
+    "zh": "加百列",
+    "en": "Gabriel",
+    "ja": "ガブリエル"
+  },
+  "wl1": {
+    "zh": "加百列",
+    "en": "Gabriel",
+    "ja": "ガブリエル"
+  },
+  "wl2": {
+    "zh": "加百列",
+    "en": "Gabriel",
+    "ja": "ガブリエル"
+  },
+  "wlyz": {
+    "zh": "加百列",
+    "en": "Gabriel",
+    "ja": "ガブリエル"
+  },
+  "erbscz": {
+    "zh": "厄瑞玻斯",
+    "en": "Erebus",
+    "ja": "エレボス"
+  },
+  "erbs0": {
+    "zh": "厄瑞玻斯",
+    "en": "Erebus",
+    "ja": "エレボス"
+  },
+  "erbs1": {
+    "zh": "厄瑞玻斯",
+    "en": "Erebus",
+    "ja": "エレボス"
+  },
+  "erbs2": {
+    "zh": "厄瑞玻斯",
+    "en": "Erebus",
+    "ja": "エレボス"
+  },
+  "erbsyz": {
+    "zh": "厄瑞玻斯",
+    "en": "Erebus",
+    "ja": "エレボス"
+  },
+  "tzdscz": {
+    "zh": "天照大神",
+    "en": "Amaterasu",
+    "ja": "アマテラス"
+  },
+  "tzds0": {
+    "zh": "天照大神",
+    "en": "Amaterasu",
+    "ja": "アマテラス"
+  },
+  "tzds1": {
+    "zh": "天照大神",
+    "en": "Amaterasu",
+    "ja": "アマテラス"
+  },
+  "tzds2": {
+    "zh": "天照大神",
+    "en": "Amaterasu",
+    "ja": "アマテラス"
+  },
+  "tzds3": {
+    "zh": "天照大神",
+    "en": "Amaterasu",
+    "ja": "アマテラス"
+  },
+  "tzdshs": {
+    "zh": "天照大神",
+    "en": "Amaterasu",
+    "ja": "アマテラス"
+  },
+  "nkscz": {
+    "zh": "倪克斯",
+    "en": "Nyx",
+    "ja": "ニュクス"
+  },
+  "nks0": {
+    "zh": "倪克斯",
+    "en": "Nyx",
+    "ja": "ニュクス"
+  },
+  "nks1": {
+    "zh": "倪克斯",
+    "en": "Nyx",
+    "ja": "ニュクス"
+  },
+  "nks2": {
+    "zh": "倪克斯",
+    "en": "Nyx",
+    "ja": "ニュクス"
+  },
+  "anbscz": {
+    "zh": "阿努比斯",
+    "en": "Anubis",
+    "ja": "アヌビス"
+  },
+  "anbs0": {
+    "zh": "阿努比斯",
+    "en": "Anubis",
+    "ja": "アヌビス"
+  },
+  "anbsyz1": {
+    "zh": "阿努比斯",
+    "en": "Anubis",
+    "ja": "アヌビス"
+  },
+  "adcz": {
+    "zh": "奥丁",
+    "en": "Odin",
+    "ja": "オーディン"
+  },
+  "ad0": {
+    "zh": "奥丁",
+    "en": "Odin",
+    "ja": "オーディン"
+  },
+  "ad1": {
+    "zh": "奥丁",
+    "en": "Odin",
+    "ja": "オーディン"
+  },
+  "ad2": {
+    "zh": "奥丁",
+    "en": "Odin",
+    "ja": "オーディン"
+  },
+  "adhs": {
+    "zh": "奥丁",
+    "en": "Odin",
+    "ja": "オーディン"
+  },
+  "ftsscz": {
+    "zh": "方塔苏斯",
+    "en": "Phantasos",
+    "ja": "パンタソス"
+  },
+  "ftss0": {
+    "zh": "方塔苏斯",
+    "en": "Phantasos",
+    "ja": "パンタソス"
+  },
+  "ftss1": {
+    "zh": "方塔苏斯",
+    "en": "Phantasos",
+    "ja": "パンタソス"
+  },
+  "ftss2": {
+    "zh": "方塔苏斯",
+    "en": "Phantasos",
+    "ja": "パンタソス"
+  },
+  "r1": {
+    "zh": "拉",
+    "en": "Ra",
+    "ja": "ラー"
+  },
+  "r2": {
+    "zh": "拉",
+    "en": "Ra",
+    "ja": "ラー"
+  },
+  "r3": {
+    "zh": "拉",
+    "en": "Ra",
+    "ja": "ラー"
+  },
+  "r4": {
+    "zh": "拉",
+    "en": "Ra",
+    "ja": "ラー"
+  },
+  "r0": {
+    "zh": "拉",
+    "en": "Ra",
+    "ja": "ラー"
+  },
+  "rnp": {
+    "zh": "拉",
+    "en": "Ra",
+    "ja": "ラー"
+  },
+  "rbdmy": {
+    "zh": "拉",
+    "en": "Ra",
+    "ja": "ラー"
+  },
+  "ryz1": {
+    "zh": "拉",
+    "en": "Ra",
+    "ja": "ラー"
+  },
+  "rhs": {
+    "zh": "拉",
+    "en": "Ra",
+    "ja": "ラー"
+  },
+  "rur": {
+    "zh": "拉",
+    "en": "Ra",
+    "ja": "ラー"
+  },
+  "rurplus": {
+    "zh": "拉",
+    "en": "Ra",
+    "ja": "ラー"
+  },
+  "rmr": {
+    "zh": "拉",
+    "en": "Ra",
+    "ja": "ラー"
+  },
+  "rcshs": {
+    "zh": "拉",
+    "en": "Ra",
+    "ja": "ラー"
+  },
+  "wncz": {
+    "zh": "舞女",
+    "en": "Izu Dancer",
+    "ja": "踊り子"
+  },
+  "wn0": {
+    "zh": "舞女",
+    "en": "Izu Dancer",
+    "ja": "踊り子"
+  },
+  "wn1": {
+    "zh": "舞女",
+    "en": "Izu Dancer",
+    "ja": "踊り子"
+  },
+  "wn2": {
+    "zh": "舞女",
+    "en": "Izu Dancer",
+    "ja": "踊り子"
+  },
+  "wnyz1": {
+    "zh": "舞女",
+    "en": "Izu Dancer",
+    "ja": "踊り子"
+  },
+  "hl0": {
+    "zh": "赫拉",
+    "en": "Hera",
+    "ja": "ヘーラー"
+  },
+  "hl1": {
+    "zh": "赫拉",
+    "en": "Hera",
+    "ja": "ヘーラー"
+  },
+  "hl2": {
+    "zh": "赫拉",
+    "en": "Hera",
+    "ja": "ヘーラー"
+  },
+  "hl3": {
+    "zh": "赫拉",
+    "en": "Hera",
+    "ja": "ヘーラー"
+  },
+  "hl4": {
+    "zh": "赫拉",
+    "en": "Hera",
+    "ja": "ヘーラー"
+  },
+  "hlyz1": {
+    "zh": "赫拉",
+    "en": "Hera",
+    "ja": "ヘーラー"
+  },
+  "hlhs": {
+    "zh": "赫拉",
+    "en": "Hera",
+    "ja": "ヘーラー"
+  },
+  "hlyz2": {
+    "zh": "赫拉",
+    "en": "Hera",
+    "ja": "ヘーラー"
+  },
+  "hlnp": {
+    "zh": "赫拉",
+    "en": "Hera",
+    "ja": "ヘーラー"
+  },
+  "hlbdmy": {
+    "zh": "赫拉",
+    "en": "Hera",
+    "ja": "ヘーラー"
+  },
+  "hljspd": {
+    "zh": "赫拉",
+    "en": "Hera",
+    "ja": "ヘーラー"
+  },
+  "hlur": {
+    "zh": "赫拉",
+    "en": "Hera",
+    "ja": "ヘーラー"
+  },
+  "hlurplus": {
+    "zh": "赫拉",
+    "en": "Hera",
+    "ja": "ヘーラー"
+  },
+  "hlmr": {
+    "zh": "赫拉",
+    "en": "Hera",
+    "ja": "ヘーラー"
+  },
+  "hlcshs": {
+    "zh": "赫拉",
+    "en": "Hera",
+    "ja": "ヘーラー"
+  },
+  "hszrcz": {
+    "zh": "火神祝融",
+    "en": "Zhu Rong",
+    "ja": "祝融"
+  },
+  "hszr0": {
+    "zh": "火神祝融",
+    "en": "Zhu Rong",
+    "ja": "祝融"
+  },
+  "hszr1": {
+    "zh": "火神祝融",
+    "en": "Zhu Rong",
+    "ja": "祝融"
+  },
+  "hszr2": {
+    "zh": "火神祝融",
+    "en": "Zhu Rong",
+    "ja": "祝融"
+  },
+  "hszryz1": {
+    "zh": "火神祝融",
+    "en": "Zhu Rong",
+    "ja": "祝融"
+  },
+  "hszrsp": {
+    "zh": "火神祝融",
+    "en": "Zhu Rong",
+    "ja": "祝融"
+  },
+  "hfstscz": {
+    "zh": "赫菲斯托斯",
+    "en": "Hephaestus",
+    "ja": "ヘファイストス"
+  },
+  "hfsts0": {
+    "zh": "赫菲斯托斯",
+    "en": "Hephaestus",
+    "ja": "ヘファイストス"
+  },
+  "hfsts1": {
+    "zh": "赫菲斯托斯",
+    "en": "Hephaestus",
+    "ja": "ヘファイストス"
+  },
+  "hfsts2": {
+    "zh": "赫菲斯托斯",
+    "en": "Hephaestus",
+    "ja": "ヘファイストス"
+  },
+  "hfstsyz1": {
+    "zh": "赫菲斯托斯",
+    "en": "Hephaestus",
+    "ja": "ヘファイストス"
+  },
+  "sdns0": {
+    "zh": "圣诞女神",
+    "en": "Xmas Angel",
+    "ja": "聖夜の天使"
+  },
+  "sdns1": {
+    "zh": "圣诞女神",
+    "en": "Xmas Angel",
+    "ja": "聖夜の天使"
+  },
+  "sdns2": {
+    "zh": "圣诞女神",
+    "en": "Xmas Angel",
+    "ja": "聖夜の天使"
+  },
+  "sdnsur": {
+    "zh": "圣诞女神",
+    "en": "Xmas Angel",
+    "ja": "聖夜の天使"
+  },
+  "yxnmcz": {
+    "zh": "伊邪那美",
+    "en": "Izanami",
+    "ja": "イザナミ"
+  },
+  "yxnm0": {
+    "zh": "伊邪那美",
+    "en": "Izanami",
+    "ja": "イザナミ"
+  },
+  "yxnm1": {
+    "zh": "伊邪那美",
+    "en": "Izanami",
+    "ja": "イザナミ"
+  },
+  "yxnm2": {
+    "zh": "伊邪那美",
+    "en": "Izanami",
+    "ja": "イザナミ"
+  },
+  "qbt0": {
+    "zh": "丘比特",
+    "en": "Cupid",
+    "ja": "キューピット"
+  },
+  "qbt1": {
+    "zh": "丘比特",
+    "en": "Cupid",
+    "ja": "キューピット"
+  },
+  "qbt2": {
+    "zh": "丘比特",
+    "en": "Cupid",
+    "ja": "キューピット"
+  },
+  "qbt3": {
+    "zh": "丘比特",
+    "en": "Cupid",
+    "ja": "キューピット"
+  },
+  "qbths": {
+    "zh": "丘比特",
+    "en": "Cupid",
+    "ja": "キューピット"
+  },
+  "qbtnp": {
+    "zh": "丘比特",
+    "en": "Cupid",
+    "ja": "キューピット"
+  },
+  "qbtbdmy": {
+    "zh": "丘比特",
+    "en": "Cupid",
+    "ja": "キューピット"
+  },
+  "qbtur": {
+    "zh": "丘比特",
+    "en": "Cupid",
+    "ja": "キューピット"
+  },
+  "qbtsp": {
+    "zh": "丘比特",
+    "en": "Cupid",
+    "ja": "キューピット"
+  },
+  "qbturplus": {
+    "zh": "丘比特",
+    "en": "Cupid",
+    "ja": "キューピット"
+  },
+  "qbtmr": {
+    "zh": "丘比特",
+    "en": "Cupid",
+    "ja": "キューピット"
+  },
+  "qbtcshs": {
+    "zh": "丘比特",
+    "en": "Cupid",
+    "ja": "キューピット"
+  },
+  "hds0": {
+    "zh": "冥王哈迪斯",
+    "en": "Hades",
+    "ja": "ハデス"
+  },
+  "hdscz": {
+    "zh": "冥王哈迪斯",
+    "en": "Hades",
+    "ja": "ハデス"
+  },
+  "hds1": {
+    "zh": "冥王哈迪斯",
+    "en": "Hades",
+    "ja": "ハデス"
+  },
+  "hds2": {
+    "zh": "冥王哈迪斯",
+    "en": "Hades",
+    "ja": "ハデス"
+  },
+  "hdsyz1": {
+    "zh": "冥王哈迪斯",
+    "en": "Hades",
+    "ja": "ハデス"
+  },
+  "ykls0": {
+    "zh": "伊卡璐斯",
+    "en": "Icarus",
+    "ja": "イカロス"
+  },
+  "ykls1": {
+    "zh": "伊卡璐斯",
+    "en": "Icarus",
+    "ja": "イカロス"
+  },
+  "ykls2": {
+    "zh": "伊卡璐斯",
+    "en": "Icarus",
+    "ja": "イカロス"
+  },
+  "yklsyz1": {
+    "zh": "伊卡璐斯",
+    "en": "Icarus",
+    "ja": "イカロス"
+  },
+  "yklshs": {
+    "zh": "伊卡璐斯",
+    "en": "Icarus",
+    "ja": "イカロス"
+  },
+  "yklsnp": {
+    "zh": "伊卡璐斯",
+    "en": "Icarus",
+    "ja": "イカロス"
+  },
+  "yklsbdmy": {
+    "zh": "伊卡璐斯",
+    "en": "Icarus",
+    "ja": "イカロス"
+  },
+  "yklsur": {
+    "zh": "伊卡璐斯",
+    "en": "Icarus",
+    "ja": "イカロス"
+  },
+  "yklsurplus": {
+    "zh": "伊卡璐斯",
+    "en": "Icarus",
+    "ja": "イカロス"
+  },
+  "yklsmr": {
+    "zh": "伊卡璐斯",
+    "en": "Icarus",
+    "ja": "イカロス"
+  },
+  "yklscshs": {
+    "zh": "伊卡璐斯",
+    "en": "Icarus",
+    "ja": "イカロス"
+  },
+  "kes0": {
+    "zh": "卡俄斯",
+    "en": "Chaos",
+    "ja": "カオス"
+  },
+  "kes1": {
+    "zh": "卡俄斯",
+    "en": "Chaos",
+    "ja": "カオス"
+  },
+  "kes2": {
+    "zh": "卡俄斯",
+    "en": "Chaos",
+    "ja": "カオス"
+  },
+  "kes3": {
+    "zh": "卡俄斯",
+    "en": "Chaos",
+    "ja": "カオス"
+  },
+  "kes4": {
+    "zh": "卡俄斯",
+    "en": "Chaos",
+    "ja": "カオス"
+  },
+  "kesyz1": {
+    "zh": "卡俄斯",
+    "en": "Chaos",
+    "ja": "カオス"
+  },
+  "keshs": {
+    "zh": "卡俄斯",
+    "en": "Chaos",
+    "ja": "カオス"
+  },
+  "kesnp": {
+    "zh": "卡俄斯",
+    "en": "Chaos",
+    "ja": "カオス"
+  },
+  "kesbdmy": {
+    "zh": "卡俄斯",
+    "en": "Chaos",
+    "ja": "カオス"
+  },
+  "kesur": {
+    "zh": "卡俄斯",
+    "en": "Chaos",
+    "ja": "カオス"
+  },
+  "kesurplus": {
+    "zh": "卡俄斯",
+    "en": "Chaos",
+    "ja": "カオス"
+  },
+  "kesmr": {
+    "zh": "卡俄斯",
+    "en": "Chaos",
+    "ja": "カオス"
+  },
+  "kescshs": {
+    "zh": "卡俄斯",
+    "en": "Chaos",
+    "ja": "カオス"
+  },
+  "hmde0": {
+    "zh": "海姆达尔",
+    "en": "Heimdall",
+    "ja": "ヘイムダル"
+  },
+  "hmde1": {
+    "zh": "海姆达尔",
+    "en": "Heimdall",
+    "ja": "ヘイムダル"
+  },
+  "hmde2": {
+    "zh": "海姆达尔",
+    "en": "Heimdall",
+    "ja": "ヘイムダル"
+  },
+  "hmde3": {
+    "zh": "海姆达尔",
+    "en": "Heimdall",
+    "ja": "ヘイムダル"
+  },
+  "hmde4": {
+    "zh": "海姆达尔",
+    "en": "Heimdall",
+    "ja": "ヘイムダル"
+  },
+  "hmdeur": {
+    "zh": "海姆达尔",
+    "en": "Heimdall",
+    "ja": "ヘイムダル"
+  },
+  "hmdeyz1": {
+    "zh": "海姆达尔",
+    "en": "Heimdall",
+    "ja": "ヘイムダル"
+  },
+  "hmdehs": {
+    "zh": "海姆达尔",
+    "en": "Heimdall",
+    "ja": "ヘイムダル"
+  },
+  "hmdenp": {
+    "zh": "海姆达尔",
+    "en": "Heimdall",
+    "ja": "ヘイムダル"
+  },
+  "hmdebdmy": {
+    "zh": "海姆达尔",
+    "en": "Heimdall",
+    "ja": "ヘイムダル"
+  },
+  "hmdeurplus": {
+    "zh": "海姆达尔",
+    "en": "Heimdall",
+    "ja": "ヘイムダル"
+  },
+  "hmdemr": {
+    "zh": "海姆达尔",
+    "en": "Heimdall",
+    "ja": "ヘイムダル"
+  },
+  "hmdecshs": {
+    "zh": "海姆达尔",
+    "en": "Heimdall",
+    "ja": "ヘイムダル"
+  },
+  "mjl0": {
+    "zh": "米迦勒",
+    "en": "Michael",
+    "ja": "ミカエル"
+  },
+  "mjl1": {
+    "zh": "米迦勒",
+    "en": "Michael",
+    "ja": "ミカエル"
+  },
+  "mjl2": {
+    "zh": "米迦勒",
+    "en": "Michael",
+    "ja": "ミカエル"
+  },
+  "mjlyz1": {
+    "zh": "米迦勒",
+    "en": "Michael",
+    "ja": "ミカエル"
+  },
+  "bmh0": {
+    "zh": "卑弥呼",
+    "en": "Himiko",
+    "ja": "ヒミコ"
+  },
+  "bmh1": {
+    "zh": "卑弥呼",
+    "en": "Himiko",
+    "ja": "ヒミコ"
+  },
+  "bmh2": {
+    "zh": "卑弥呼",
+    "en": "Himiko",
+    "ja": "ヒミコ"
+  },
+  "bmhhs": {
+    "zh": "卑弥呼",
+    "en": "Himiko",
+    "ja": "ヒミコ"
+  },
+  "bmhnp": {
+    "zh": "卑弥呼",
+    "en": "Himiko",
+    "ja": "ヒミコ"
+  },
+  "bmhbdmy": {
+    "zh": "卑弥呼",
+    "en": "Himiko",
+    "ja": "ヒミコ"
+  },
+  "bmhur": {
+    "zh": "卑弥呼",
+    "en": "Himiko",
+    "ja": "ヒミコ"
+  },
+  "bmhurplus": {
+    "zh": "卑弥呼",
+    "en": "Himiko",
+    "ja": "ヒミコ"
+  },
+  "bmhmr": {
+    "zh": "卑弥呼",
+    "en": "Himiko",
+    "ja": "ヒミコ"
+  },
+  "bmhcshs": {
+    "zh": "卑弥呼",
+    "en": "Himiko",
+    "ja": "ヒミコ"
+  },
+  "zrnz0": {
+    "zh": "缘结神",
+    "en": "Enmusubi",
+    "ja": "縁結びの神"
+  },
+  "zrnz1": {
+    "zh": "缘结神",
+    "en": "Enmusubi",
+    "ja": "縁結びの神"
+  },
+  "zrnzys1": {
+    "zh": "缘结神",
+    "en": "Enmusubi",
+    "ja": "縁結びの神"
+  },
+  "zrnznp": {
+    "zh": "缘结神",
+    "en": "Enmusubi",
+    "ja": "縁結びの神"
+  },
+  "zrnzur": {
+    "zh": "缘结神",
+    "en": "Enmusubi",
+    "ja": "縁結びの神"
+  },
+  "zrnzurplus": {
+    "zh": "缘结神",
+    "en": "Enmusubi",
+    "ja": "縁結びの神"
+  },
+  "zrnzmr": {
+    "zh": "缘结神",
+    "en": "Enmusubi",
+    "ja": "縁結びの神"
+  },
+  "zrnzcshs": {
+    "zh": "缘结神",
+    "en": "Enmusubi",
+    "ja": "縁結びの神"
+  },
+  "zrnzbdmy": {
+    "zh": "缘结神",
+    "en": "Enmusubi",
+    "ja": "縁結びの神"
+  },
+  "lb0": {
+    "zh": "冰霜龙母",
+    "en": "Frost Dragon",
+    "ja": "氷霜竜母"
+  },
+  "lbhs": {
+    "zh": "冰霜龙母",
+    "en": "Frost Dragon",
+    "ja": "氷霜竜母"
+  },
+  "lbnp": {
+    "zh": "冰霜龙母",
+    "en": "Frost Dragon",
+    "ja": "氷霜竜母"
+  },
+  "lbur": {
+    "zh": "冰霜龙母",
+    "en": "Frost Dragon",
+    "ja": "氷霜竜母"
+  },
+  "lburplus": {
+    "zh": "冰霜龙母",
+    "en": "Frost Dragon",
+    "ja": "氷霜竜母"
+  },
+  "lbmr": {
+    "zh": "冰霜龙母",
+    "en": "Frost Dragon",
+    "ja": "氷霜竜母"
+  },
+  "lbcshs": {
+    "zh": "冰霜龙母",
+    "en": "Frost Dragon",
+    "ja": "氷霜竜母"
+  },
+  "lh0": {
+    "zh": "灰烬龙女",
+    "en": "Ember Dragon",
+    "ja": "燼滅の竜女"
+  },
+  "lhhs": {
+    "zh": "灰烬龙女",
+    "en": "Ember Dragon",
+    "ja": "燼滅の竜女"
+  },
+  "lhur": {
+    "zh": "灰烬龙女",
+    "en": "Ember Dragon",
+    "ja": "燼滅の竜女"
+  },
+  "lhurplus": {
+    "zh": "灰烬龙女",
+    "en": "Ember Dragon",
+    "ja": "燼滅の竜女"
+  },
+  "lhmr": {
+    "zh": "灰烬龙女",
+    "en": "Ember Dragon",
+    "ja": "燼滅の竜女"
+  },
+  "lhcshs": {
+    "zh": "灰烬龙女",
+    "en": "Ember Dragon",
+    "ja": "燼滅の竜女"
+  },
+  "ll0": {
+    "zh": "风暴之龙",
+    "en": "Storm Dragon",
+    "ja": "暴風竜"
+  },
+  "llhs": {
+    "zh": "风暴之龙",
+    "en": "Storm Dragon",
+    "ja": "暴風竜"
+  },
+  "llur": {
+    "zh": "风暴之龙",
+    "en": "Storm Dragon",
+    "ja": "暴風竜"
+  },
+  "llurplus": {
+    "zh": "风暴之龙",
+    "en": "Storm Dragon",
+    "ja": "暴風竜"
+  },
+  "llmr": {
+    "zh": "风暴之龙",
+    "en": "Storm Dragon",
+    "ja": "暴風竜"
+  },
+  "llcshs": {
+    "zh": "风暴之龙",
+    "en": "Storm Dragon",
+    "ja": "暴風竜"
+  },
+  "cn0": {
+    "zh": "丑牛",
+    "en": "Zodiac Ox",
+    "ja": "丑牛"
+  },
+  "fly0": {
+    "zh": "芙蕾雅",
+    "en": "Freyja",
+    "ja": "フレイヤ"
+  },
+  "fly1": {
+    "zh": "芙蕾雅",
+    "en": "Freyja",
+    "ja": "フレイヤ"
+  },
+  "fly2": {
+    "zh": "芙蕾雅",
+    "en": "Freyja",
+    "ja": "フレイヤ"
+  },
+  "flyhs": {
+    "zh": "芙蕾雅",
+    "en": "Freyja",
+    "ja": "フレイヤ"
+  },
+  "flyznq": {
+    "zh": "芙蕾雅",
+    "en": "Freyja",
+    "ja": "フレイヤ"
+  },
+  "flynp": {
+    "zh": "芙蕾雅",
+    "en": "Freyja",
+    "ja": "フレイヤ"
+  },
+  "flyur": {
+    "zh": "芙蕾雅",
+    "en": "Freyja",
+    "ja": "フレイヤ"
+  },
+  "flyurplus": {
+    "zh": "芙蕾雅",
+    "en": "Freyja",
+    "ja": "フレイヤ"
+  },
+  "flymr": {
+    "zh": "芙蕾雅",
+    "en": "Freyja",
+    "ja": "フレイヤ"
+  },
+  "flycshs": {
+    "zh": "芙蕾雅",
+    "en": "Freyja",
+    "ja": "フレイヤ"
+  },
+  "my0": {
+    "zh": "猫又",
+    "en": "Nekomata",
+    "ja": "猫又"
+  },
+  "jyj0": {
+    "zh": "金鱼姬",
+    "en": "Kingyo",
+    "ja": "キンギョ姫"
+  },
+  "hyj0": {
+    "zh": "辉夜姬",
+    "en": "Princess Kaguya",
+    "ja": "カグヤ姫"
+  },
+  "sqe0": {
+    "zh": "沈青儿",
+    "en": "Sim Cheong",
+    "ja": "瀋青児"
+  },
+  "sqe1": {
+    "zh": "沈青儿",
+    "en": "Sim Cheong",
+    "ja": "瀋青児"
+  },
+  "sqe2": {
+    "zh": "沈青儿",
+    "en": "Sim Cheong",
+    "ja": "瀋青児"
+  },
+  "sqehs": {
+    "zh": "沈青儿",
+    "en": "Sim Cheong",
+    "ja": "瀋青児"
+  },
+  "sqeqkjs": {
+    "zh": "沈青儿",
+    "en": "Sim Cheong",
+    "ja": "瀋青児"
+  },
+  "sqenp": {
+    "zh": "沈青儿",
+    "en": "Sim Cheong",
+    "ja": "瀋青児"
+  },
+  "sqebdmy": {
+    "zh": "沈青儿",
+    "en": "Sim Cheong",
+    "ja": "瀋青児"
+  },
+  "sqeur": {
+    "zh": "沈青儿",
+    "en": "Sim Cheong",
+    "ja": "瀋青児"
+  },
+  "sqeurplus": {
+    "zh": "沈青儿",
+    "en": "Sim Cheong",
+    "ja": "瀋青児"
+  },
+  "sqemr": {
+    "zh": "沈青儿",
+    "en": "Sim Cheong",
+    "ja": "瀋青児"
+  },
+  "sqecshs": {
+    "zh": "沈青儿",
+    "en": "Sim Cheong",
+    "ja": "瀋青児"
+  },
+  "ywj0": {
+    "zh": "双子座",
+    "en": "Gemini",
+    "ja": "ジェミニ"
+  },
+  "ywjhs": {
+    "zh": "双子座",
+    "en": "Gemini",
+    "ja": "ジェミニ"
+  },
+  "ywjur": {
+    "zh": "双子座",
+    "en": "Gemini",
+    "ja": "ジェミニ"
+  },
+  "ywjurplus": {
+    "zh": "双子座",
+    "en": "Gemini",
+    "ja": "ジェミニ"
+  },
+  "ywjmr": {
+    "zh": "双子座",
+    "en": "Gemini",
+    "ja": "ジェミニ"
+  },
+  "ywjcshs": {
+    "zh": "双子座",
+    "en": "Gemini",
+    "ja": "ジェミニ"
+  },
+  "ce0": {
+    "zh": "嫦娥",
+    "en": "Chang'e",
+    "ja": "嫦娥"
+  },
+  "ce1": {
+    "zh": "嫦娥",
+    "en": "Chang'e",
+    "ja": "嫦娥"
+  },
+  "ce2": {
+    "zh": "嫦娥",
+    "en": "Chang'e",
+    "ja": "嫦娥"
+  },
+  "cehs": {
+    "zh": "嫦娥",
+    "en": "Chang'e",
+    "ja": "嫦娥"
+  },
+  "cenp": {
+    "zh": "嫦娥",
+    "en": "Chang'e",
+    "ja": "嫦娥"
+  },
+  "ceur": {
+    "zh": "嫦娥",
+    "en": "Chang'e",
+    "ja": "嫦娥"
+  },
+  "ceurplus": {
+    "zh": "嫦娥",
+    "en": "Chang'e",
+    "ja": "嫦娥"
+  },
+  "cemr": {
+    "zh": "嫦娥",
+    "en": "Chang'e",
+    "ja": "嫦娥"
+  },
+  "cecshs": {
+    "zh": "嫦娥",
+    "en": "Chang'e",
+    "ja": "嫦娥"
+  },
+  "ce3": {
+    "zh": "嫦娥",
+    "en": "Chang'e",
+    "ja": "嫦娥"
+  },
+  "axl0": {
+    "zh": "阿修罗",
+    "en": "Asura",
+    "ja": "阿修羅"
+  },
+  "axl1": {
+    "zh": "阿修罗",
+    "en": "Asura",
+    "ja": "阿修羅"
+  },
+  "axl2": {
+    "zh": "阿修罗",
+    "en": "Asura",
+    "ja": "阿修羅"
+  },
+  "axl3": {
+    "zh": "阿修罗",
+    "en": "Asura",
+    "ja": "阿修羅"
+  },
+  "axlhs": {
+    "zh": "阿修罗",
+    "en": "Asura",
+    "ja": "阿修羅"
+  },
+  "axlnp": {
+    "zh": "阿修罗",
+    "en": "Asura",
+    "ja": "阿修羅"
+  },
+  "axlur": {
+    "zh": "阿修罗",
+    "en": "Asura",
+    "ja": "阿修羅"
+  },
+  "axlurplus": {
+    "zh": "阿修罗",
+    "en": "Asura",
+    "ja": "阿修羅"
+  },
+  "axlmr": {
+    "zh": "阿修罗",
+    "en": "Asura",
+    "ja": "阿修羅"
+  },
+  "axlcshs": {
+    "zh": "阿修罗",
+    "en": "Asura",
+    "ja": "阿修羅"
+  },
+  "ydn0": {
+    "zh": "雅典娜",
+    "en": "Athena",
+    "ja": "アテナ"
+  },
+  "ydnhs": {
+    "zh": "雅典娜",
+    "en": "Athena",
+    "ja": "アテナ"
+  },
+  "ydnnp": {
+    "zh": "雅典娜",
+    "en": "Athena",
+    "ja": "アテナ"
+  },
+  "ydnur": {
+    "zh": "雅典娜",
+    "en": "Athena",
+    "ja": "アテナ"
+  },
+  "ydnurplus": {
+    "zh": "雅典娜",
+    "en": "Athena",
+    "ja": "アテナ"
+  },
+  "ydnmr": {
+    "zh": "雅典娜",
+    "en": "Athena",
+    "ja": "アテナ"
+  },
+  "ydncshs": {
+    "zh": "雅典娜",
+    "en": "Athena",
+    "ja": "アテナ"
+  },
+  "yh0": {
+    "zh": "寅虎",
+    "en": "Zodiac Tiger",
+    "ja": "寅虎"
+  },
+  "mjz0": {
+    "zh": "摩羯座",
+    "en": "Capricornus",
+    "ja": "カプリコーン"
+  },
+  "mjz1": {
+    "zh": "摩羯座",
+    "en": "Capricornus",
+    "ja": "カプリコーン"
+  },
+  "mjz2": {
+    "zh": "摩羯座",
+    "en": "Capricornus",
+    "ja": "カプリコーン"
+  },
+  "mjzhs": {
+    "zh": "摩羯座",
+    "en": "Capricornus",
+    "ja": "カプリコーン"
+  },
+  "mjznp": {
+    "zh": "摩羯座",
+    "en": "Capricornus",
+    "ja": "カプリコーン"
+  },
+  "mjzur": {
+    "zh": "摩羯座",
+    "en": "Capricornus",
+    "ja": "カプリコーン"
+  },
+  "mjzurplus": {
+    "zh": "摩羯座",
+    "en": "Capricornus",
+    "ja": "カプリコーン"
+  },
+  "mjzmr": {
+    "zh": "摩羯座",
+    "en": "Capricornus",
+    "ja": "カプリコーン"
+  },
+  "mjzcshs": {
+    "zh": "摩羯座",
+    "en": "Capricornus",
+    "ja": "カプリコーン"
+  },
+  "wlsp": {
+    "zh": "SP加百列",
+    "en": "SP Gabriel",
+    "ja": "SPガブリエル"
+  },
+  "syz0": {
+    "zh": "双鱼座",
+    "en": "Pisces",
+    "ja": "パイシス"
+  },
+  "syz1": {
+    "zh": "双鱼座",
+    "en": "Pisces",
+    "ja": "パイシス"
+  },
+  "syz2": {
+    "zh": "双鱼座",
+    "en": "Pisces",
+    "ja": "パイシス"
+  },
+  "syzhs": {
+    "zh": "双鱼座",
+    "en": "Pisces",
+    "ja": "パイシス"
+  },
+  "syznp": {
+    "zh": "双鱼座",
+    "en": "Pisces",
+    "ja": "パイシス"
+  },
+  "syzur": {
+    "zh": "双鱼座",
+    "en": "Pisces",
+    "ja": "パイシス"
+  },
+  "syzurplus": {
+    "zh": "双鱼座",
+    "en": "Pisces",
+    "ja": "パイシス"
+  },
+  "syzmr": {
+    "zh": "双鱼座",
+    "en": "Pisces",
+    "ja": "パイシス"
+  },
+  "syzcshs": {
+    "zh": "双鱼座",
+    "en": "Pisces",
+    "ja": "パイシス"
+  },
+  "wns0": {
+    "zh": "维纳斯",
+    "en": "Venus",
+    "ja": "ヴィーナス"
+  },
+  "wns1": {
+    "zh": "维纳斯",
+    "en": "Venus",
+    "ja": "ヴィーナス"
+  },
+  "wns2": {
+    "zh": "维纳斯",
+    "en": "Venus",
+    "ja": "ヴィーナス"
+  },
+  "wnshs": {
+    "zh": "维纳斯",
+    "en": "Venus",
+    "ja": "ヴィーナス"
+  },
+  "wnsur": {
+    "zh": "维纳斯",
+    "en": "Venus",
+    "ja": "ヴィーナス"
+  },
+  "wnsurplus": {
+    "zh": "维纳斯",
+    "en": "Venus",
+    "ja": "ヴィーナス"
+  },
+  "wnsmr": {
+    "zh": "维纳斯",
+    "en": "Venus",
+    "ja": "ヴィーナス"
+  },
+  "wnscshs": {
+    "zh": "维纳斯",
+    "en": "Venus",
+    "ja": "ヴィーナス"
+  },
+  "zs0": {
+    "zh": "宙斯",
+    "en": "Zeus",
+    "ja": "ゼウス"
+  },
+  "zshs": {
+    "zh": "宙斯",
+    "en": "Zeus",
+    "ja": "ゼウス"
+  },
+  "zsur": {
+    "zh": "宙斯",
+    "en": "Zeus",
+    "ja": "ゼウス"
+  },
+  "zsurplus": {
+    "zh": "宙斯",
+    "en": "Zeus",
+    "ja": "ゼウス"
+  },
+  "zsmr": {
+    "zh": "宙斯",
+    "en": "Zeus",
+    "ja": "ゼウス"
+  },
+  "zscshs": {
+    "zh": "宙斯",
+    "en": "Zeus",
+    "ja": "ゼウス"
+  },
+  "lj0": {
+    "zh": "洛基",
+    "en": "Loki",
+    "ja": "ロッキー"
+  },
+  "ljhs": {
+    "zh": "洛基",
+    "en": "Loki",
+    "ja": "ロッキー"
+  },
+  "ljnp": {
+    "zh": "洛基",
+    "en": "Loki",
+    "ja": "ロッキー"
+  },
+  "ljur": {
+    "zh": "洛基",
+    "en": "Loki",
+    "ja": "ロッキー"
+  },
+  "ljurplus": {
+    "zh": "洛基",
+    "en": "Loki",
+    "ja": "ロッキー"
+  },
+  "ljmr": {
+    "zh": "洛基",
+    "en": "Loki",
+    "ja": "ロッキー"
+  },
+  "ljcshs": {
+    "zh": "洛基",
+    "en": "Loki",
+    "ja": "ロッキー"
+  },
+  "se0": {
+    "zh": "索尔",
+    "en": "Thor",
+    "ja": "トール"
+  },
+  "sehs": {
+    "zh": "索尔",
+    "en": "Thor",
+    "ja": "トール"
+  },
+  "seur": {
+    "zh": "索尔",
+    "en": "Thor",
+    "ja": "トール"
+  },
+  "seurplus": {
+    "zh": "索尔",
+    "en": "Thor",
+    "ja": "トール"
+  },
+  "semr": {
+    "zh": "索尔",
+    "en": "Thor",
+    "ja": "トール"
+  },
+  "secshs": {
+    "zh": "索尔",
+    "en": "Thor",
+    "ja": "トール"
+  },
+  "abl0": {
+    "zh": "阿波罗",
+    "en": "Apollo",
+    "ja": "アポロ"
+  },
+  "ablhs": {
+    "zh": "阿波罗",
+    "en": "Apollo",
+    "ja": "アポロ"
+  },
+  "ablnp": {
+    "zh": "阿波罗",
+    "en": "Apollo",
+    "ja": "アポロ"
+  },
+  "ablur": {
+    "zh": "阿波罗",
+    "en": "Apollo",
+    "ja": "アポロ"
+  },
+  "ablurplus": {
+    "zh": "阿波罗",
+    "en": "Apollo",
+    "ja": "アポロ"
+  },
+  "ablmr": {
+    "zh": "阿波罗",
+    "en": "Apollo",
+    "ja": "アポロ"
+  },
+  "ablcshs": {
+    "zh": "阿波罗",
+    "en": "Apollo",
+    "ja": "アポロ"
+  },
+  "yhy0": {
+    "zh": "樱花妖",
+    "en": "Sakura Spirit",
+    "ja": "桜の精"
+  },
+  "mt0": {
+    "zh": "卯兔",
+    "en": "Zodiac Rabbit",
+    "ja": "卯兎"
+  },
+  "hls0": {
+    "zh": "荷鲁斯",
+    "en": "Horus",
+    "ja": "ホルス"
+  },
+  "hlsnp": {
+    "zh": "荷鲁斯",
+    "en": "Horus",
+    "ja": "ホルス"
+  },
+  "hlsur": {
+    "zh": "荷鲁斯",
+    "en": "Horus",
+    "ja": "ホルス"
+  },
+  "hlsurplus": {
+    "zh": "荷鲁斯",
+    "en": "Horus",
+    "ja": "ホルス"
+  },
+  "hlsmr": {
+    "zh": "荷鲁斯",
+    "en": "Horus",
+    "ja": "ホルス"
+  },
+  "hlscshs": {
+    "zh": "荷鲁斯",
+    "en": "Horus",
+    "ja": "ホルス"
+  },
+  "hlsmy": {
+    "zh": "荷鲁斯",
+    "en": "Horus",
+    "ja": "ホルス"
+  },
+  "flj0": {
+    "zh": "弗丽嘉",
+    "en": "Frigga",
+    "ja": "フリッグ"
+  },
+  "fljhs": {
+    "zh": "弗丽嘉",
+    "en": "Frigga",
+    "ja": "フリッグ"
+  },
+  "fljnp": {
+    "zh": "弗丽嘉",
+    "en": "Frigga",
+    "ja": "フリッグ"
+  },
+  "fljur": {
+    "zh": "弗丽嘉",
+    "en": "Frigga",
+    "ja": "フリッグ"
+  },
+  "fljurplus": {
+    "zh": "弗丽嘉",
+    "en": "Frigga",
+    "ja": "フリッグ"
+  },
+  "fljmr": {
+    "zh": "弗丽嘉",
+    "en": "Frigga",
+    "ja": "フリッグ"
+  },
+  "fljcshs": {
+    "zh": "弗丽嘉",
+    "en": "Frigga",
+    "ja": "フリッグ"
+  },
+  "ars0": {
+    "zh": "阿瑞斯",
+    "en": "Ares",
+    "ja": "アレス"
+  },
+  "arshs": {
+    "zh": "阿瑞斯",
+    "en": "Ares",
+    "ja": "アレス"
+  },
+  "arsur": {
+    "zh": "阿瑞斯",
+    "en": "Ares",
+    "ja": "アレス"
+  },
+  "arsurplus": {
+    "zh": "阿瑞斯",
+    "en": "Ares",
+    "ja": "アレス"
+  },
+  "arsmr": {
+    "zh": "阿瑞斯",
+    "en": "Ares",
+    "ja": "アレス"
+  },
+  "arscshs": {
+    "zh": "阿瑞斯",
+    "en": "Ares",
+    "ja": "アレス"
+  },
+  "wleur": {
+    "zh": "乌列尔",
+    "en": "Uriel",
+    "ja": "ウリエル"
+  },
+  "wlehs": {
+    "zh": "乌列尔",
+    "en": "Uriel",
+    "ja": "ウリエル"
+  },
+  "wleurplus": {
+    "zh": "乌列尔",
+    "en": "Uriel",
+    "ja": "ウリエル"
+  },
+  "wlemr": {
+    "zh": "乌列尔",
+    "en": "Uriel",
+    "ja": "ウリエル"
+  },
+  "wlecshs": {
+    "zh": "乌列尔",
+    "en": "Uriel",
+    "ja": "ウリエル"
+  },
+  "cl0": {
+    "zh": "辰龙",
+    "en": "Zodiac Dragon",
+    "ja": "辰竜"
+  },
+  "hlanp": {
+    "zh": "海拉",
+    "en": "Hela",
+    "ja": "ヘル"
+  },
+  "hlaur": {
+    "zh": "海拉",
+    "en": "Hela",
+    "ja": "ヘル"
+  },
+  "hlahs": {
+    "zh": "海拉",
+    "en": "Hela",
+    "ja": "ヘル"
+  },
+  "hlafhj": {
+    "zh": "海拉",
+    "en": "Hela",
+    "ja": "ヘル"
+  },
+  "hlachmy": {
+    "zh": "海拉",
+    "en": "Hela",
+    "ja": "ヘル"
+  },
+  "hlaurplus": {
+    "zh": "海拉",
+    "en": "Hela",
+    "ja": "ヘル"
+  },
+  "hlamr": {
+    "zh": "海拉",
+    "en": "Hela",
+    "ja": "ヘル"
+  },
+  "hlacshs": {
+    "zh": "海拉",
+    "en": "Hela",
+    "ja": "ヘル"
+  },
+  "hlabdmy": {
+    "zh": "海拉",
+    "en": "Hela",
+    "ja": "ヘル"
+  },
+  "plmxsnp": {
+    "zh": "普罗米修斯",
+    "en": "Prometheus",
+    "ja": "プロメテウス"
+  },
+  "plmxsur": {
+    "zh": "普罗米修斯",
+    "en": "Prometheus",
+    "ja": "プロメテウス"
+  },
+  "plmxsurplus": {
+    "zh": "普罗米修斯",
+    "en": "Prometheus",
+    "ja": "プロメテウス"
+  },
+  "plmxsmr": {
+    "zh": "普罗米修斯",
+    "en": "Prometheus",
+    "ja": "プロメテウス"
+  },
+  "plmxscshs": {
+    "zh": "普罗米修斯",
+    "en": "Prometheus",
+    "ja": "プロメテウス"
+  },
+  "ztslfehs": {
+    "zh": "智天使拉斐尔",
+    "en": "Raphael the Archangel",
+    "ja": "知天使ラファエル"
+  },
+  "ztslfenp": {
+    "zh": "智天使拉斐尔",
+    "en": "Raphael the Archangel",
+    "ja": "知天使ラファエル"
+  },
+  "ztslfebdmy": {
+    "zh": "智天使拉斐尔",
+    "en": "Raphael the Archangel",
+    "ja": "知天使ラファエル"
+  },
+  "ztslfemr": {
+    "zh": "智天使拉斐尔",
+    "en": "Raphael the Archangel",
+    "ja": "知天使ラファエル"
+  },
+  "ztslfecshs": {
+    "zh": "智天使拉斐尔",
+    "en": "Raphael the Archangel",
+    "ja": "知天使ラファエル"
+  },
+  "ss0": {
+    "zh": "巳蛇",
+    "en": "Zodiac Snake",
+    "ja": "巳蛇"
+  },
+  "yzmnllsnp": {
+    "zh": "夜行者莉莉丝",
+    "en": "Lilith the Night Walker",
+    "ja": "夜行者リリス"
+  },
+  "yzmnlls": {
+    "zh": "夜行者莉莉丝",
+    "en": "Lilith the Night Walker",
+    "ja": "夜行者リリス"
+  },
+  "yzmnllscshs": {
+    "zh": "夜行者莉莉丝",
+    "en": "Lilith the Night Walker",
+    "ja": "夜行者リリス"
+  },
+  "dtslxfnp": {
+    "zh": "堕天使路西法",
+    "en": "Lucifer the Fallen Angel",
+    "ja": "堕天使ルシファー"
+  },
+  "dtslxf": {
+    "zh": "堕天使路西法",
+    "en": "Lucifer the Fallen Angel",
+    "ja": "堕天使ルシファー"
+  },
+  "dtslxfcshs": {
+    "zh": "堕天使路西法",
+    "en": "Lucifer the Fallen Angel",
+    "ja": "堕天使ルシファー"
+  },
+  "sszzd": {
+    "zh": "神誓者贞德",
+    "en": "Jeanne d'Arc the Sworn Warrior",
+    "ja": "神誓者ジャンヌ"
+  },
+  "sszzdcshs": {
+    "zh": "神誓者贞德",
+    "en": "Jeanne d'Arc the Sworn Warrior",
+    "ja": "神誓者ジャンヌ"
+  },
+  "sszzdmy": {
+    "zh": "神誓者贞德",
+    "en": "Jeanne d'Arc the Sworn Warrior",
+    "ja": "神誓者ジャンヌ"
+  },
+  "hhbsdbdmy": {
+    "zh": "海皇波塞冬",
+    "en": "Poseidon the Sea Sovereign",
+    "ja": "海皇ポセイドン"
+  },
+  "hhbsd": {
+    "zh": "海皇波塞冬",
+    "en": "Poseidon the Sea Sovereign",
+    "ja": "海皇ポセイドン"
+  },
+  "hhbsdcshs": {
+    "zh": "海皇波塞冬",
+    "en": "Poseidon the Sea Sovereign",
+    "ja": "海皇ポセイドン"
+  },
+  "ssanbsbdmy": {
+    "zh": "死神阿努比斯",
+    "en": "Anubis the Deathlord",
+    "ja": "死神アヌビス"
+  },
+  "ssanbs": {
+    "zh": "死神阿努比斯",
+    "en": "Anubis the Deathlord",
+    "ja": "死神アヌビス"
+  },
+  "ssanbscshs": {
+    "zh": "死神阿努比斯",
+    "en": "Anubis the Deathlord",
+    "ja": "死神アヌビス"
+  },
+  "bdzhydbdmy": {
+    "zh": "不凋之花伊敦",
+    "en": "Idun the Unwithering Flower",
+    "ja": "不凋の花イドゥン"
+  },
+  "bdzhyd": {
+    "zh": "不凋之花伊敦",
+    "en": "Idun the Unwithering Flower",
+    "ja": "不凋の花イドゥン"
+  },
+  "bdzhydcshs": {
+    "zh": "不凋之花伊敦",
+    "en": "Idun the Unwithering Flower",
+    "ja": "不凋の花イドゥン"
+  },
+  "lznmxsbdmy": {
+    "zh": "律者涅墨西斯",
+    "en": "Nemesis the Orderkeeper",
+    "ja": "律者ネメシス"
+  },
+  "lznmxs": {
+    "zh": "律者涅墨西斯",
+    "en": "Nemesis the Orderkeeper",
+    "ja": "律者ネメシス"
+  },
+  "lznmxscshs": {
+    "zh": "律者涅墨西斯",
+    "en": "Nemesis the Orderkeeper",
+    "ja": "律者ネメシス"
+  },
+  "smzpdlnp": {
+    "zh": "守秘者潘多拉",
+    "en": "Pandora the Secretkeeper",
+    "ja": "守秘者パンドラ"
+  },
+  "smzpdl": {
+    "zh": "守秘者潘多拉",
+    "en": "Pandora the Secretkeeper",
+    "ja": "守秘者パンドラ"
+  },
+  "smzpdlcshs": {
+    "zh": "守秘者潘多拉",
+    "en": "Pandora the Secretkeeper",
+    "ja": "守秘者パンドラ"
+  },
+  "ssz": {
+    "zh": "射手座",
+    "en": "Sagittarius",
+    "ja": "サジタリウス"
+  },
+  "sszcshs": {
+    "zh": "射手座",
+    "en": "Sagittarius",
+    "ja": "サジタリウス"
+  },
+  "mlsd": {
+    "zh": "梅林",
+    "en": "Merlin",
+    "ja": "メルリン"
+  },
+  "ml": {
+    "zh": "梅林",
+    "en": "Merlin",
+    "ja": "メルリン"
+  },
+  "mlcshs": {
+    "zh": "梅林",
+    "en": "Merlin",
+    "ja": "メルリン"
+  },
+  "mlmy": {
+    "zh": "梅林",
+    "en": "Merlin",
+    "ja": "メルリン"
+  },
+  "zfzmdssd": {
+    "zh": "咒缚者美杜莎",
+    "en": "Medusa the Cursebound",
+    "ja": "呪縛者メデューサ"
+  },
+  "zfzmds": {
+    "zh": "咒缚者美杜莎",
+    "en": "Medusa the Cursebound",
+    "ja": "呪縛者メデューサ"
+  },
+  "zfzmdscshs": {
+    "zh": "咒缚者美杜莎",
+    "en": "Medusa the Cursebound",
+    "ja": "呪縛者メデューサ"
+  },
+  "spznp": {
+    "zh": "水瓶座",
+    "en": "Aquarius",
+    "ja": "アクエリアス"
+  },
+  "spz": {
+    "zh": "水瓶座",
+    "en": "Aquarius",
+    "ja": "アクエリアス"
+  },
+  "spzcshs": {
+    "zh": "水瓶座",
+    "en": "Aquarius",
+    "ja": "アクエリアス"
+  },
+  "tdfxbdmy": {
+    "zh": "天帝伏羲",
+    "en": "Fuxi the Heavenruler",
+    "ja": "天帝伏羲"
+  },
+  "tdfxcj": {
+    "zh": "天帝伏羲",
+    "en": "Fuxi the Heavenruler",
+    "ja": "天帝伏羲"
+  },
+  "tdfx": {
+    "zh": "天帝伏羲",
+    "en": "Fuxi the Heavenruler",
+    "ja": "天帝伏羲"
+  },
+  "tdfxcshs": {
+    "zh": "天帝伏羲",
+    "en": "Fuxi the Heavenruler",
+    "ja": "天帝伏羲"
+  },
+  "wm0": {
+    "zh": "午马",
+    "en": "Zodiac Horse",
+    "ja": "午馬"
+  },
+  "byz": {
+    "zh": "白羊座",
+    "en": "Aries",
+    "ja": "アリエス"
+  },
+  "byzcshs": {
+    "zh": "白羊座",
+    "en": "Aries",
+    "ja": "アリエス"
+  },
+  "jnz": {
+    "zh": "金牛座",
+    "en": "Taurus",
+    "ja": "タウラス"
+  },
+  "jnzcshs": {
+    "zh": "金牛座",
+    "en": "Taurus",
+    "ja": "タウラス"
+  },
+  "aetms": {
+    "zh": "阿尔忒弥斯",
+    "en": "Artemis",
+    "ja": "アルテミス"
+  },
+  "aetmscshs": {
+    "zh": "阿尔忒弥斯",
+    "en": "Artemis",
+    "ja": "アルテミス"
+  },
+  "pexsmy": {
+    "zh": "珀尔修斯",
+    "en": "Perseus",
+    "ja": "ペルセウス"
+  },
+  "pexs": {
+    "zh": "珀尔修斯",
+    "en": "Perseus",
+    "ja": "ペルセウス"
+  },
+  "pexscshs": {
+    "zh": "珀尔修斯",
+    "en": "Perseus",
+    "ja": "ペルセウス"
+  },
+  "pexsbdmy": {
+    "zh": "珀尔修斯",
+    "en": "Perseus",
+    "ja": "ペルセウス"
+  },
+  "jxzmy": {
+    "zh": "巨蟹座",
+    "en": "Cancer",
+    "ja": "キャンサー"
+  },
+  "jxz": {
+    "zh": "巨蟹座",
+    "en": "Cancer",
+    "ja": "キャンサー"
+  },
+  "jxzcshs": {
+    "zh": "巨蟹座",
+    "en": "Cancer",
+    "ja": "キャンサー"
+  },
+  "szz": {
+    "zh": "狮子座",
+    "en": "Leo",
+    "ja": "レオ"
+  },
+  "szzcshs": {
+    "zh": "狮子座",
+    "en": "Leo",
+    "ja": "レオ"
+  },
+  "cnz": {
+    "zh": "处女座",
+    "en": "Virgo",
+    "ja": "バルゴ"
+  },
+  "cnzcshs": {
+    "zh": "处女座",
+    "en": "Virgo",
+    "ja": "バルゴ"
+  },
+  "cnzmy": {
+    "zh": "处女座",
+    "en": "Virgo",
+    "ja": "バルゴ"
+  },
+  "tcz": {
+    "zh": "天秤座",
+    "en": "Libra",
+    "ja": "ライブラ"
+  },
+  "tczcshs": {
+    "zh": "天秤座",
+    "en": "Libra",
+    "ja": "ライブラ"
+  },
+  "txz": {
+    "zh": "天蝎座",
+    "en": "Scorpio",
+    "ja": "スコーピオン"
+  },
+  "txzcshs": {
+    "zh": "天蝎座",
+    "en": "Scorpio",
+    "ja": "スコーピオン"
+  },
+  "txzwytd": {
+    "zh": "天蝎座",
+    "en": "Scorpio",
+    "ja": "スコーピオン"
+  },
+  "yzxnks": {
+    "zh": "夜之心倪克斯",
+    "en": "Nyx the Nightheart",
+    "ja": "夜の心ニュクス"
+  },
+  "yzxnkscshs": {
+    "zh": "夜之心倪克斯",
+    "en": "Nyx the Nightheart",
+    "ja": "夜の心ニュクス"
+  },
+  "yzxnksqyfr": {
+    "zh": "夜之心倪克斯",
+    "en": "Nyx the Nightheart",
+    "ja": "夜の心ニュクス"
+  }
+}

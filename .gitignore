@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.env
+.env.local
+.DS_Store
+*.local
+
+# 本地测试残留
+.tmp-*/
+
+# 本地文档，不入库（文件保留在工作区）
+docs/
+README*.md
+
+# 本地辅助文件（只在本地用，不入库）
+scripts/_audit.mjs
+scripts/build-idleangels.mjs
+scripts/deploy-batch.mjs
+*.bat
+.deploy-ids.json
+.deploy-release.json

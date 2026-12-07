@@ -1,0 +1,29 @@
+{
+  "name": "idleangels-live-viewer",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "本地 Spine 模型查看器：模型列表、播放控制、槽位开关与视频导出",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "model:list": "node scripts/scan-model-library.mjs",
+    "voice:map": "node scripts/build-voice-map.mjs",
+    "name:map": "node scripts/build-name-map.mjs",
+    "bundle:meta": "node scripts/build-bundle-meta.mjs"
+  },
+  "dependencies": {
+    "@esotericsoftware/spine-webgl": "4.1.56",
+    "@esotericsoftware/spine-webgl-4.2": "npm:@esotericsoftware/spine-webgl@4.2.43",
+    "idleangels-live-viewer": "file:",
+    "jszip": "^3.10.1",
+    "mp4-muxer": "^5.2.2",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.3.4",
+    "vite": "5.4.14"
+  }
+}

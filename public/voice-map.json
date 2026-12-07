@@ -1,0 +1,3628 @@
+{
+  "spine_ad_cz": {
+    "folder": "ad",
+    "clips": [
+      "hero_ad1.opus",
+      "hero_ad2.opus",
+      "hero_ad3.opus",
+      "hero_ad4.opus"
+    ]
+  },
+  "spine_ad0": {
+    "folder": "ad",
+    "clips": [
+      "hero_ad1.opus",
+      "hero_ad2.opus",
+      "hero_ad3.opus",
+      "hero_ad4.opus"
+    ]
+  },
+  "spine_ad1": {
+    "folder": "ad",
+    "clips": [
+      "hero_ad1.opus",
+      "hero_ad2.opus",
+      "hero_ad3.opus",
+      "hero_ad4.opus"
+    ]
+  },
+  "spine_ad2": {
+    "folder": "ad",
+    "clips": [
+      "hero_ad1.opus",
+      "hero_ad2.opus",
+      "hero_ad3.opus",
+      "hero_ad4.opus"
+    ]
+  },
+  "spine_ad_hs": {
+    "folder": "ad",
+    "clips": [
+      "hero_ad1.opus",
+      "hero_ad2.opus",
+      "hero_ad3.opus",
+      "hero_ad4.opus"
+    ]
+  },
+  "spine_anbs_cz": {
+    "folder": "anbs",
+    "clips": [
+      "hero_anbs1.opus",
+      "hero_anbs2.opus",
+      "hero_anbs3.opus",
+      "hero_anbs4.opus"
+    ]
+  },
+  "spine_anbs0": {
+    "folder": "anbs",
+    "clips": [
+      "hero_anbs1.opus",
+      "hero_anbs2.opus",
+      "hero_anbs3.opus",
+      "hero_anbs4.opus"
+    ]
+  },
+  "spine_anbs_yz1": {
+    "folder": "anbs",
+    "clips": [
+      "hero_anbs1.opus",
+      "hero_anbs2.opus",
+      "hero_anbs3.opus",
+      "hero_anbs4.opus"
+    ]
+  },
+  "spine_axl0": {
+    "folder": "axl_ur",
+    "clips": [
+      "hero_axl_ur1.opus",
+      "hero_axl_ur2.opus",
+      "hero_axl_ur3.opus",
+      "hero_axl_ur4.opus"
+    ]
+  },
+  "spine_axl1": {
+    "folder": "axl_ur",
+    "clips": [
+      "hero_axl_ur1.opus",
+      "hero_axl_ur2.opus",
+      "hero_axl_ur3.opus",
+      "hero_axl_ur4.opus"
+    ]
+  },
+  "spine_axl2": {
+    "folder": "axl_ur",
+    "clips": [
+      "hero_axl_ur1.opus",
+      "hero_axl_ur2.opus",
+      "hero_axl_ur3.opus",
+      "hero_axl_ur4.opus"
+    ]
+  },
+  "spine_axl3": {
+    "folder": "axl_ur",
+    "clips": [
+      "hero_axl_ur1.opus",
+      "hero_axl_ur2.opus",
+      "hero_axl_ur3.opus",
+      "hero_axl_ur4.opus"
+    ]
+  },
+  "spine_axl_hs": {
+    "folder": "axl_ur",
+    "clips": [
+      "hero_axl_ur1.opus",
+      "hero_axl_ur2.opus",
+      "hero_axl_ur3.opus",
+      "hero_axl_ur4.opus"
+    ]
+  },
+  "spine_axl_np": {
+    "folder": "axl_ur",
+    "clips": [
+      "hero_axl_ur1.opus",
+      "hero_axl_ur2.opus",
+      "hero_axl_ur3.opus",
+      "hero_axl_ur4.opus"
+    ]
+  },
+  "spine_axl_ur": {
+    "folder": "axl_ur",
+    "clips": [
+      "hero_axl_ur1.opus",
+      "hero_axl_ur2.opus",
+      "hero_axl_ur3.opus",
+      "hero_axl_ur4.opus"
+    ]
+  },
+  "spine_axl_ur_plus": {
+    "folder": "axl_ur",
+    "clips": [
+      "hero_axl_ur1.opus",
+      "hero_axl_ur2.opus",
+      "hero_axl_ur3.opus",
+      "hero_axl_ur4.opus"
+    ]
+  },
+  "spine_axl_mr": {
+    "folder": "axl_ur",
+    "clips": [
+      "hero_axl_ur1.opus",
+      "hero_axl_ur2.opus",
+      "hero_axl_ur3.opus",
+      "hero_axl_ur4.opus"
+    ]
+  },
+  "spine_axl_cshs": {
+    "folder": "axl_ur",
+    "clips": [
+      "hero_axl_ur1.opus",
+      "hero_axl_ur2.opus",
+      "hero_axl_ur3.opus",
+      "hero_axl_ur4.opus"
+    ]
+  },
+  "spine_blgz_cz": {
+    "folder": "blgz",
+    "clips": [
+      "hero_blgz1.opus",
+      "hero_blgz2.opus",
+      "hero_blgz3.opus",
+      "hero_blgz4.opus"
+    ]
+  },
+  "spine_blgz0": {
+    "folder": "blgz",
+    "clips": [
+      "hero_blgz1.opus",
+      "hero_blgz2.opus",
+      "hero_blgz3.opus",
+      "hero_blgz4.opus"
+    ]
+  },
+  "spine_blgz1": {
+    "folder": "blgz",
+    "clips": [
+      "hero_blgz1.opus",
+      "hero_blgz2.opus",
+      "hero_blgz3.opus",
+      "hero_blgz4.opus"
+    ]
+  },
+  "spine_blgz2": {
+    "folder": "blgz",
+    "clips": [
+      "hero_blgz1.opus",
+      "hero_blgz2.opus",
+      "hero_blgz3.opus",
+      "hero_blgz4.opus"
+    ]
+  },
+  "spine_blgz_yz1": {
+    "folder": "blgz",
+    "clips": [
+      "hero_blgz1.opus",
+      "hero_blgz2.opus",
+      "hero_blgz3.opus",
+      "hero_blgz4.opus"
+    ]
+  },
+  "spine_bmh0": {
+    "folder": "bmh_ur",
+    "clips": [
+      "hero_bmh1.opus",
+      "hero_bmh2.opus",
+      "hero_bmh3.opus",
+      "hero_bmh4.opus"
+    ]
+  },
+  "spine_bmh1": {
+    "folder": "bmh_ur",
+    "clips": [
+      "hero_bmh1.opus",
+      "hero_bmh2.opus",
+      "hero_bmh3.opus",
+      "hero_bmh4.opus"
+    ]
+  },
+  "spine_bmh2": {
+    "folder": "bmh_ur",
+    "clips": [
+      "hero_bmh1.opus",
+      "hero_bmh2.opus",
+      "hero_bmh3.opus",
+      "hero_bmh4.opus"
+    ]
+  },
+  "spine_bmh_hs": {
+    "folder": "bmh_ur",
+    "clips": [
+      "hero_bmh1.opus",
+      "hero_bmh2.opus",
+      "hero_bmh3.opus",
+      "hero_bmh4.opus"
+    ]
+  },
+  "spine_bmh_np": {
+    "folder": "bmh_ur",
+    "clips": [
+      "hero_bmh1.opus",
+      "hero_bmh2.opus",
+      "hero_bmh3.opus",
+      "hero_bmh4.opus"
+    ]
+  },
+  "spine_bmh_bdmy": {
+    "folder": "bmh_ur",
+    "clips": [
+      "hero_bmh1.opus",
+      "hero_bmh2.opus",
+      "hero_bmh3.opus",
+      "hero_bmh4.opus"
+    ]
+  },
+  "spine_bmh_ur": {
+    "folder": "bmh_ur",
+    "clips": [
+      "hero_bmh1.opus",
+      "hero_bmh2.opus",
+      "hero_bmh3.opus",
+      "hero_bmh4.opus"
+    ]
+  },
+  "spine_bmh_ur_plus": {
+    "folder": "bmh_ur",
+    "clips": [
+      "hero_bmh1.opus",
+      "hero_bmh2.opus",
+      "hero_bmh3.opus",
+      "hero_bmh4.opus"
+    ]
+  },
+  "spine_bmh_mr": {
+    "folder": "bmh_ur",
+    "clips": [
+      "hero_bmh1.opus",
+      "hero_bmh2.opus",
+      "hero_bmh3.opus",
+      "hero_bmh4.opus"
+    ]
+  },
+  "spine_bmh_cshs": {
+    "folder": "bmh_ur",
+    "clips": [
+      "hero_bmh1.opus",
+      "hero_bmh2.opus",
+      "hero_bmh3.opus",
+      "hero_bmh4.opus"
+    ]
+  },
+  "spine_bsd_cz": {
+    "folder": "bsd",
+    "clips": [
+      "hero_bsd1.opus",
+      "hero_bsd2.opus",
+      "hero_bsd3.opus",
+      "hero_bsd4.opus"
+    ]
+  },
+  "spine_bsd0": {
+    "folder": "bsd",
+    "clips": [
+      "hero_bsd1.opus",
+      "hero_bsd2.opus",
+      "hero_bsd3.opus",
+      "hero_bsd4.opus"
+    ]
+  },
+  "spine_bsd1": {
+    "folder": "bsd",
+    "clips": [
+      "hero_bsd1.opus",
+      "hero_bsd2.opus",
+      "hero_bsd3.opus",
+      "hero_bsd4.opus"
+    ]
+  },
+  "spine_bsd2": {
+    "folder": "bsd",
+    "clips": [
+      "hero_bsd1.opus",
+      "hero_bsd2.opus",
+      "hero_bsd3.opus",
+      "hero_bsd4.opus"
+    ]
+  },
+  "spine_bsd_yz1": {
+    "folder": "bsd",
+    "clips": [
+      "hero_bsd1.opus",
+      "hero_bsd2.opus",
+      "hero_bsd3.opus",
+      "hero_bsd4.opus"
+    ]
+  },
+  "spine_ce0": {
+    "folder": "ce_ur",
+    "clips": [
+      "hero_ce_ur1.opus",
+      "hero_ce_ur2.opus",
+      "hero_ce_ur3.opus",
+      "hero_ce_ur4.opus"
+    ]
+  },
+  "spine_ce1": {
+    "folder": "ce_ur",
+    "clips": [
+      "hero_ce_ur1.opus",
+      "hero_ce_ur2.opus",
+      "hero_ce_ur3.opus",
+      "hero_ce_ur4.opus"
+    ]
+  },
+  "spine_ce2": {
+    "folder": "ce_ur",
+    "clips": [
+      "hero_ce_ur1.opus",
+      "hero_ce_ur2.opus",
+      "hero_ce_ur3.opus",
+      "hero_ce_ur4.opus"
+    ]
+  },
+  "spine_ce_hs": {
+    "folder": "ce_ur",
+    "clips": [
+      "hero_ce_ur1.opus",
+      "hero_ce_ur2.opus",
+      "hero_ce_ur3.opus",
+      "hero_ce_ur4.opus"
+    ]
+  },
+  "spine_ce_np": {
+    "folder": "ce_ur",
+    "clips": [
+      "hero_ce_ur1.opus",
+      "hero_ce_ur2.opus",
+      "hero_ce_ur3.opus",
+      "hero_ce_ur4.opus"
+    ]
+  },
+  "spine_ce3": {
+    "folder": "ce_ur",
+    "clips": [
+      "hero_ce_ur1.opus",
+      "hero_ce_ur2.opus",
+      "hero_ce_ur3.opus",
+      "hero_ce_ur4.opus"
+    ]
+  },
+  "spine_ce_ur": {
+    "folder": "ce_ur",
+    "clips": [
+      "hero_ce_ur1.opus",
+      "hero_ce_ur2.opus",
+      "hero_ce_ur3.opus",
+      "hero_ce_ur4.opus"
+    ]
+  },
+  "spine_ce_ur_plus": {
+    "folder": "ce_ur",
+    "clips": [
+      "hero_ce_ur1.opus",
+      "hero_ce_ur2.opus",
+      "hero_ce_ur3.opus",
+      "hero_ce_ur4.opus"
+    ]
+  },
+  "spine_ce_mr": {
+    "folder": "ce_ur",
+    "clips": [
+      "hero_ce_ur1.opus",
+      "hero_ce_ur2.opus",
+      "hero_ce_ur3.opus",
+      "hero_ce_ur4.opus"
+    ]
+  },
+  "spine_ce_cshs": {
+    "folder": "ce_ur",
+    "clips": [
+      "hero_ce_ur1.opus",
+      "hero_ce_ur2.opus",
+      "hero_ce_ur3.opus",
+      "hero_ce_ur4.opus"
+    ]
+  },
+  "spine_cn0": {
+    "folder": "cn",
+    "clips": [
+      "hero_cn1.opus",
+      "hero_cn2.opus",
+      "hero_cn3.opus",
+      "hero_cn4.opus"
+    ]
+  },
+  "spine_erbs_cz": {
+    "folder": "erbs",
+    "clips": [
+      "hero_erbs1.opus",
+      "hero_erbs2.opus",
+      "hero_erbs3.opus",
+      "hero_erbs4.opus"
+    ]
+  },
+  "spine_erbs0": {
+    "folder": "erbs",
+    "clips": [
+      "hero_erbs1.opus",
+      "hero_erbs2.opus",
+      "hero_erbs3.opus",
+      "hero_erbs4.opus"
+    ]
+  },
+  "spine_erbs1": {
+    "folder": "erbs",
+    "clips": [
+      "hero_erbs1.opus",
+      "hero_erbs2.opus",
+      "hero_erbs3.opus",
+      "hero_erbs4.opus"
+    ]
+  },
+  "spine_erbs2": {
+    "folder": "erbs",
+    "clips": [
+      "hero_erbs1.opus",
+      "hero_erbs2.opus",
+      "hero_erbs3.opus",
+      "hero_erbs4.opus"
+    ]
+  },
+  "spine_erbs_yz": {
+    "folder": "erbs",
+    "clips": [
+      "hero_erbs1.opus",
+      "hero_erbs2.opus",
+      "hero_erbs3.opus",
+      "hero_erbs4.opus"
+    ]
+  },
+  "spine_fly0": {
+    "folder": "fly_ur",
+    "clips": [
+      "hero_fly_ur1.opus",
+      "hero_fly_ur2.opus",
+      "hero_fly_ur3.opus",
+      "hero_fly_ur4.opus"
+    ]
+  },
+  "spine_fly1": {
+    "folder": "fly_ur",
+    "clips": [
+      "hero_fly_ur1.opus",
+      "hero_fly_ur2.opus",
+      "hero_fly_ur3.opus",
+      "hero_fly_ur4.opus"
+    ]
+  },
+  "spine_fly2": {
+    "folder": "fly_ur",
+    "clips": [
+      "hero_fly_ur1.opus",
+      "hero_fly_ur2.opus",
+      "hero_fly_ur3.opus",
+      "hero_fly_ur4.opus"
+    ]
+  },
+  "spine_fly_hs": {
+    "folder": "fly_ur",
+    "clips": [
+      "hero_fly_ur1.opus",
+      "hero_fly_ur2.opus",
+      "hero_fly_ur3.opus",
+      "hero_fly_ur4.opus"
+    ]
+  },
+  "spine_fly_znq": {
+    "folder": "fly_ur",
+    "clips": [
+      "hero_fly_ur1.opus",
+      "hero_fly_ur2.opus",
+      "hero_fly_ur3.opus",
+      "hero_fly_ur4.opus"
+    ]
+  },
+  "spine_fly_np": {
+    "folder": "fly_ur",
+    "clips": [
+      "hero_fly_ur1.opus",
+      "hero_fly_ur2.opus",
+      "hero_fly_ur3.opus",
+      "hero_fly_ur4.opus"
+    ]
+  },
+  "spine_fly_ur": {
+    "folder": "fly_ur",
+    "clips": [
+      "hero_fly_ur1.opus",
+      "hero_fly_ur2.opus",
+      "hero_fly_ur3.opus",
+      "hero_fly_ur4.opus"
+    ]
+  },
+  "spine_fly_ur_plus": {
+    "folder": "fly_ur",
+    "clips": [
+      "hero_fly_ur1.opus",
+      "hero_fly_ur2.opus",
+      "hero_fly_ur3.opus",
+      "hero_fly_ur4.opus"
+    ]
+  },
+  "spine_fly_mr": {
+    "folder": "fly_ur",
+    "clips": [
+      "hero_fly_ur1.opus",
+      "hero_fly_ur2.opus",
+      "hero_fly_ur3.opus",
+      "hero_fly_ur4.opus"
+    ]
+  },
+  "spine_fly_cshs": {
+    "folder": "fly_ur",
+    "clips": [
+      "hero_fly_ur1.opus",
+      "hero_fly_ur2.opus",
+      "hero_fly_ur3.opus",
+      "hero_fly_ur4.opus"
+    ]
+  },
+  "spine_ftss_cz": {
+    "folder": "ftss",
+    "clips": [
+      "hero_ftss1.opus",
+      "hero_ftss2.opus",
+      "hero_ftss3.opus",
+      "hero_ftss4.opus"
+    ]
+  },
+  "spine_ftss0": {
+    "folder": "ftss",
+    "clips": [
+      "hero_ftss1.opus",
+      "hero_ftss2.opus",
+      "hero_ftss3.opus",
+      "hero_ftss4.opus"
+    ]
+  },
+  "spine_ftss1": {
+    "folder": "ftss",
+    "clips": [
+      "hero_ftss1.opus",
+      "hero_ftss2.opus",
+      "hero_ftss3.opus",
+      "hero_ftss4.opus"
+    ]
+  },
+  "spine_ftss2": {
+    "folder": "ftss",
+    "clips": [
+      "hero_ftss1.opus",
+      "hero_ftss2.opus",
+      "hero_ftss3.opus",
+      "hero_ftss4.opus"
+    ]
+  },
+  "spine_fx_cz": {
+    "folder": "fx",
+    "clips": [
+      "hero_fx1.opus",
+      "hero_fx2.opus",
+      "hero_fx3.opus",
+      "hero_fx4.opus"
+    ]
+  },
+  "spine_fx0": {
+    "folder": "fx",
+    "clips": [
+      "hero_fx1.opus",
+      "hero_fx2.opus",
+      "hero_fx3.opus",
+      "hero_fx4.opus"
+    ]
+  },
+  "spine_fx1": {
+    "folder": "fx",
+    "clips": [
+      "hero_fx1.opus",
+      "hero_fx2.opus",
+      "hero_fx3.opus",
+      "hero_fx4.opus"
+    ]
+  },
+  "spine_fx2": {
+    "folder": "fx",
+    "clips": [
+      "hero_fx1.opus",
+      "hero_fx2.opus",
+      "hero_fx3.opus",
+      "hero_fx4.opus"
+    ]
+  },
+  "spine_fx_yz": {
+    "folder": "fx",
+    "clips": [
+      "hero_fx1.opus",
+      "hero_fx2.opus",
+      "hero_fx3.opus",
+      "hero_fx4.opus"
+    ]
+  },
+  "spine_gb_cz": {
+    "folder": "gb",
+    "clips": [
+      "hero_gb1.opus",
+      "hero_gb2.opus",
+      "hero_gb3.opus",
+      "hero_gb4.opus"
+    ]
+  },
+  "spine_gb0": {
+    "folder": "gb",
+    "clips": [
+      "hero_gb1.opus",
+      "hero_gb2.opus",
+      "hero_gb3.opus",
+      "hero_gb4.opus"
+    ]
+  },
+  "spine_gb1": {
+    "folder": "gb",
+    "clips": [
+      "hero_gb1.opus",
+      "hero_gb2.opus",
+      "hero_gb3.opus",
+      "hero_gb4.opus"
+    ]
+  },
+  "spine_gb2": {
+    "folder": "gb",
+    "clips": [
+      "hero_gb1.opus",
+      "hero_gb2.opus",
+      "hero_gb3.opus",
+      "hero_gb4.opus"
+    ]
+  },
+  "spine_gb_yz1": {
+    "folder": "gb",
+    "clips": [
+      "hero_gb1.opus",
+      "hero_gb2.opus",
+      "hero_gb3.opus",
+      "hero_gb4.opus"
+    ]
+  },
+  "spine_gy_cz": {
+    "folder": "gy",
+    "clips": [
+      "hero_gy1.opus",
+      "hero_gy2.opus",
+      "hero_gy3.opus",
+      "hero_gy4.opus"
+    ]
+  },
+  "spine_gy0": {
+    "folder": "gy",
+    "clips": [
+      "hero_gy1.opus",
+      "hero_gy2.opus",
+      "hero_gy3.opus",
+      "hero_gy4.opus"
+    ]
+  },
+  "spine_gy1": {
+    "folder": "gy",
+    "clips": [
+      "hero_gy1.opus",
+      "hero_gy2.opus",
+      "hero_gy3.opus",
+      "hero_gy4.opus"
+    ]
+  },
+  "spine_gy2": {
+    "folder": "gy",
+    "clips": [
+      "hero_gy1.opus",
+      "hero_gy2.opus",
+      "hero_gy3.opus",
+      "hero_gy4.opus"
+    ]
+  },
+  "spine_gy_yz1": {
+    "folder": "gy",
+    "clips": [
+      "hero_gy1.opus",
+      "hero_gy2.opus",
+      "hero_gy3.opus",
+      "hero_gy4.opus"
+    ]
+  },
+  "spine_hfsts_cz": {
+    "folder": "hfsts",
+    "clips": [
+      "hero_hfsts1.opus",
+      "hero_hfsts2.opus",
+      "hero_hfsts3.opus",
+      "hero_hfsts4.opus"
+    ]
+  },
+  "spine_hfsts0": {
+    "folder": "hfsts",
+    "clips": [
+      "hero_hfsts1.opus",
+      "hero_hfsts2.opus",
+      "hero_hfsts3.opus",
+      "hero_hfsts4.opus"
+    ]
+  },
+  "spine_hfsts1": {
+    "folder": "hfsts",
+    "clips": [
+      "hero_hfsts1.opus",
+      "hero_hfsts2.opus",
+      "hero_hfsts3.opus",
+      "hero_hfsts4.opus"
+    ]
+  },
+  "spine_hfsts2": {
+    "folder": "hfsts",
+    "clips": [
+      "hero_hfsts1.opus",
+      "hero_hfsts2.opus",
+      "hero_hfsts3.opus",
+      "hero_hfsts4.opus"
+    ]
+  },
+  "spine_hfsts_yz1": {
+    "folder": "hfsts",
+    "clips": [
+      "hero_hfsts1.opus",
+      "hero_hfsts2.opus",
+      "hero_hfsts3.opus",
+      "hero_hfsts4.opus"
+    ]
+  },
+  "spine_hl3": {
+    "folder": "hl_yn",
+    "clips": [
+      "hero_hl1.opus",
+      "hero_hl2.opus",
+      "hero_hl3.opus",
+      "hero_hl4.opus"
+    ]
+  },
+  "spine_hl4": {
+    "folder": "hl_yn",
+    "clips": [
+      "hero_hl1.opus",
+      "hero_hl2.opus",
+      "hero_hl3.opus",
+      "hero_hl4.opus"
+    ]
+  },
+  "spine_hl_yz1": {
+    "folder": "hl_yn",
+    "clips": [
+      "hero_hl1.opus",
+      "hero_hl2.opus",
+      "hero_hl3.opus",
+      "hero_hl4.opus"
+    ]
+  },
+  "spine_hl_hs": {
+    "folder": "hl_yn",
+    "clips": [
+      "hero_hl1.opus",
+      "hero_hl2.opus",
+      "hero_hl3.opus",
+      "hero_hl4.opus"
+    ]
+  },
+  "spine_hl_yz2": {
+    "folder": "hl_yn",
+    "clips": [
+      "hero_hl1.opus",
+      "hero_hl2.opus",
+      "hero_hl3.opus",
+      "hero_hl4.opus"
+    ]
+  },
+  "spine_hl_np": {
+    "folder": "hl_yn",
+    "clips": [
+      "hero_hl1.opus",
+      "hero_hl2.opus",
+      "hero_hl3.opus",
+      "hero_hl4.opus"
+    ]
+  },
+  "spine_hl_bdmy": {
+    "folder": "hl_yn",
+    "clips": [
+      "hero_hl1.opus",
+      "hero_hl2.opus",
+      "hero_hl3.opus",
+      "hero_hl4.opus"
+    ]
+  },
+  "spine_hl_jspd": {
+    "folder": "hl_yn",
+    "clips": [
+      "hero_hl1.opus",
+      "hero_hl2.opus",
+      "hero_hl3.opus",
+      "hero_hl4.opus"
+    ]
+  },
+  "spine_hl_ur": {
+    "folder": "hl_ur",
+    "clips": [
+      "hero_hl1.opus",
+      "hero_hl2.opus",
+      "hero_hl3.opus",
+      "hero_hl4.opus"
+    ]
+  },
+  "spine_hl_ur_plus": {
+    "folder": "hl_ur",
+    "clips": [
+      "hero_hl1.opus",
+      "hero_hl2.opus",
+      "hero_hl3.opus",
+      "hero_hl4.opus"
+    ]
+  },
+  "spine_hl_mr": {
+    "folder": "hl_ur",
+    "clips": [
+      "hero_hl1.opus",
+      "hero_hl2.opus",
+      "hero_hl3.opus",
+      "hero_hl4.opus"
+    ]
+  },
+  "spine_hl_cshs": {
+    "folder": "hl_ur",
+    "clips": [
+      "hero_hl1.opus",
+      "hero_hl2.opus",
+      "hero_hl3.opus",
+      "hero_hl4.opus"
+    ]
+  },
+  "spine_hl0": {
+    "folder": "hl_yn",
+    "clips": [
+      "hero_hl1.opus",
+      "hero_hl2.opus",
+      "hero_hl3.opus",
+      "hero_hl4.opus"
+    ]
+  },
+  "spine_hl1": {
+    "folder": "hl_yn",
+    "clips": [
+      "hero_hl1.opus",
+      "hero_hl2.opus",
+      "hero_hl3.opus",
+      "hero_hl4.opus"
+    ]
+  },
+  "spine_hl2": {
+    "folder": "hl_yn",
+    "clips": [
+      "hero_hl1.opus",
+      "hero_hl2.opus",
+      "hero_hl3.opus",
+      "hero_hl4.opus"
+    ]
+  },
+  "spine_hmde3": {
+    "folder": "hmde_yn",
+    "clips": [
+      "hero_hmde1.opus",
+      "hero_hmde2.opus",
+      "hero_hmde3.opus",
+      "hero_hmde4.opus"
+    ]
+  },
+  "spine_hmde4": {
+    "folder": "hmde_yn",
+    "clips": [
+      "hero_hmde1.opus",
+      "hero_hmde2.opus",
+      "hero_hmde3.opus",
+      "hero_hmde4.opus"
+    ]
+  },
+  "spine_hmde_yz1": {
+    "folder": "hmde_yn",
+    "clips": [
+      "hero_hmde1.opus",
+      "hero_hmde2.opus",
+      "hero_hmde3.opus",
+      "hero_hmde4.opus"
+    ]
+  },
+  "spine_hmde_hs": {
+    "folder": "hmde_yn",
+    "clips": [
+      "hero_hmde1.opus",
+      "hero_hmde2.opus",
+      "hero_hmde3.opus",
+      "hero_hmde4.opus"
+    ]
+  },
+  "spine_hmde_np": {
+    "folder": "hmde_yn",
+    "clips": [
+      "hero_hmde1.opus",
+      "hero_hmde2.opus",
+      "hero_hmde3.opus",
+      "hero_hmde4.opus"
+    ]
+  },
+  "spine_hmde_bdmy": {
+    "folder": "hmde_yn",
+    "clips": [
+      "hero_hmde1.opus",
+      "hero_hmde2.opus",
+      "hero_hmde3.opus",
+      "hero_hmde4.opus"
+    ]
+  },
+  "spine_hmde_ur_plus": {
+    "folder": "hmde_yn",
+    "clips": [
+      "hero_hmde1.opus",
+      "hero_hmde2.opus",
+      "hero_hmde3.opus",
+      "hero_hmde4.opus"
+    ]
+  },
+  "spine_hmde_mr": {
+    "folder": "hmde_yn",
+    "clips": [
+      "hero_hmde1.opus",
+      "hero_hmde2.opus",
+      "hero_hmde3.opus",
+      "hero_hmde4.opus"
+    ]
+  },
+  "spine_hmde_cshs": {
+    "folder": "hmde_yn",
+    "clips": [
+      "hero_hmde1.opus",
+      "hero_hmde2.opus",
+      "hero_hmde3.opus",
+      "hero_hmde4.opus"
+    ]
+  },
+  "spine_hmde_ur": {
+    "folder": "hmde_ur",
+    "clips": [
+      "hero_hmde1.opus",
+      "hero_hmde2.opus",
+      "hero_hmde3.opus",
+      "hero_hmde4.opus"
+    ]
+  },
+  "spine_hmde0": {
+    "folder": "hmde_yn",
+    "clips": [
+      "hero_hmde1.opus",
+      "hero_hmde2.opus",
+      "hero_hmde3.opus",
+      "hero_hmde4.opus"
+    ]
+  },
+  "spine_hmde1": {
+    "folder": "hmde_yn",
+    "clips": [
+      "hero_hmde1.opus",
+      "hero_hmde2.opus",
+      "hero_hmde3.opus",
+      "hero_hmde4.opus"
+    ]
+  },
+  "spine_hmde2": {
+    "folder": "hmde_yn",
+    "clips": [
+      "hero_hmde1.opus",
+      "hero_hmde2.opus",
+      "hero_hmde3.opus",
+      "hero_hmde4.opus"
+    ]
+  },
+  "spine_hszr_cz": {
+    "folder": "hszr",
+    "clips": [
+      "hero_hszr1.opus",
+      "hero_hszr2.opus",
+      "hero_hszr3.opus",
+      "hero_hszr4.opus"
+    ]
+  },
+  "spine_hszr0": {
+    "folder": "hszr",
+    "clips": [
+      "hero_hszr1.opus",
+      "hero_hszr2.opus",
+      "hero_hszr3.opus",
+      "hero_hszr4.opus"
+    ]
+  },
+  "spine_hszr1": {
+    "folder": "hszr",
+    "clips": [
+      "hero_hszr1.opus",
+      "hero_hszr2.opus",
+      "hero_hszr3.opus",
+      "hero_hszr4.opus"
+    ]
+  },
+  "spine_hszr2": {
+    "folder": "hszr",
+    "clips": [
+      "hero_hszr1.opus",
+      "hero_hszr2.opus",
+      "hero_hszr3.opus",
+      "hero_hszr4.opus"
+    ]
+  },
+  "spine_hszr_yz1": {
+    "folder": "hszr",
+    "clips": [
+      "hero_hszr1.opus",
+      "hero_hszr2.opus",
+      "hero_hszr3.opus",
+      "hero_hszr4.opus"
+    ]
+  },
+  "spine_hszr_sp": {
+    "folder": "hszr",
+    "clips": [
+      "hero_hszr1.opus",
+      "hero_hszr2.opus",
+      "hero_hszr3.opus",
+      "hero_hszr4.opus"
+    ]
+  },
+  "spine_hyj0": {
+    "folder": "hyj",
+    "clips": [
+      "hero_hyj1.opus",
+      "hero_hyj2.opus",
+      "hero_hyj3.opus",
+      "hero_hyj4.opus"
+    ]
+  },
+  "spine_jyj0": {
+    "folder": "jyj",
+    "clips": [
+      "hero_jyj2.opus",
+      "hero_jyj3.opus",
+      "hero_jyj4.opus"
+    ]
+  },
+  "spine_kes3": {
+    "folder": "kes_yn",
+    "clips": [
+      "hero_kes1.opus",
+      "hero_kes2.opus",
+      "hero_kes3.opus",
+      "hero_kes4.opus"
+    ]
+  },
+  "spine_kes4": {
+    "folder": "kes_yn",
+    "clips": [
+      "hero_kes1.opus",
+      "hero_kes2.opus",
+      "hero_kes3.opus",
+      "hero_kes4.opus"
+    ]
+  },
+  "spine_kes_yz1": {
+    "folder": "kes_yn",
+    "clips": [
+      "hero_kes1.opus",
+      "hero_kes2.opus",
+      "hero_kes3.opus",
+      "hero_kes4.opus"
+    ]
+  },
+  "spine_kes_hs": {
+    "folder": "kes_yn",
+    "clips": [
+      "hero_kes1.opus",
+      "hero_kes2.opus",
+      "hero_kes3.opus",
+      "hero_kes4.opus"
+    ]
+  },
+  "spine_kes_np": {
+    "folder": "kes_yn",
+    "clips": [
+      "hero_kes1.opus",
+      "hero_kes2.opus",
+      "hero_kes3.opus",
+      "hero_kes4.opus"
+    ]
+  },
+  "spine_kes_bdmy": {
+    "folder": "kes_yn",
+    "clips": [
+      "hero_kes1.opus",
+      "hero_kes2.opus",
+      "hero_kes3.opus",
+      "hero_kes4.opus"
+    ]
+  },
+  "spine_kes_ur": {
+    "folder": "kes_yn",
+    "clips": [
+      "hero_kes1.opus",
+      "hero_kes2.opus",
+      "hero_kes3.opus",
+      "hero_kes4.opus"
+    ]
+  },
+  "spine_kes_ur_plus": {
+    "folder": "kes_yn",
+    "clips": [
+      "hero_kes1.opus",
+      "hero_kes2.opus",
+      "hero_kes3.opus",
+      "hero_kes4.opus"
+    ]
+  },
+  "spine_kes_mr": {
+    "folder": "kes_yn",
+    "clips": [
+      "hero_kes1.opus",
+      "hero_kes2.opus",
+      "hero_kes3.opus",
+      "hero_kes4.opus"
+    ]
+  },
+  "spine_kes_cshs": {
+    "folder": "kes_yn",
+    "clips": [
+      "hero_kes1.opus",
+      "hero_kes2.opus",
+      "hero_kes3.opus",
+      "hero_kes4.opus"
+    ]
+  },
+  "spine_kes0": {
+    "folder": "kes_yn",
+    "clips": [
+      "hero_kes1.opus",
+      "hero_kes2.opus",
+      "hero_kes3.opus",
+      "hero_kes4.opus"
+    ]
+  },
+  "spine_kes1": {
+    "folder": "kes_yn",
+    "clips": [
+      "hero_kes1.opus",
+      "hero_kes2.opus",
+      "hero_kes3.opus",
+      "hero_kes4.opus"
+    ]
+  },
+  "spine_kes2": {
+    "folder": "kes_yn",
+    "clips": [
+      "hero_kes1.opus",
+      "hero_kes2.opus",
+      "hero_kes3.opus",
+      "hero_kes4.opus"
+    ]
+  },
+  "spine_lb0": {
+    "folder": "lb_ur",
+    "clips": [
+      "hero_lb_ur1.opus",
+      "hero_lb_ur2.opus",
+      "hero_lb_ur3.opus",
+      "hero_lb_ur4.opus"
+    ]
+  },
+  "spine_lb_hs": {
+    "folder": "lb_ur",
+    "clips": [
+      "hero_lb_ur1.opus",
+      "hero_lb_ur2.opus",
+      "hero_lb_ur3.opus",
+      "hero_lb_ur4.opus"
+    ]
+  },
+  "spine_lb_np": {
+    "folder": "lb_ur",
+    "clips": [
+      "hero_lb_ur1.opus",
+      "hero_lb_ur2.opus",
+      "hero_lb_ur3.opus",
+      "hero_lb_ur4.opus"
+    ]
+  },
+  "spine_lb_ur": {
+    "folder": "lb_ur",
+    "clips": [
+      "hero_lb_ur1.opus",
+      "hero_lb_ur2.opus",
+      "hero_lb_ur3.opus",
+      "hero_lb_ur4.opus"
+    ]
+  },
+  "spine_lb_ur_plus": {
+    "folder": "lb_ur",
+    "clips": [
+      "hero_lb_ur1.opus",
+      "hero_lb_ur2.opus",
+      "hero_lb_ur3.opus",
+      "hero_lb_ur4.opus"
+    ]
+  },
+  "spine_lb_mr": {
+    "folder": "lb_ur",
+    "clips": [
+      "hero_lb_ur1.opus",
+      "hero_lb_ur2.opus",
+      "hero_lb_ur3.opus",
+      "hero_lb_ur4.opus"
+    ]
+  },
+  "spine_lb_cshs": {
+    "folder": "lb_ur",
+    "clips": [
+      "hero_lb_ur1.opus",
+      "hero_lb_ur2.opus",
+      "hero_lb_ur3.opus",
+      "hero_lb_ur4.opus"
+    ]
+  },
+  "spine_lh0": {
+    "folder": "lh_ur",
+    "clips": [
+      "hero_lh_ur1.opus",
+      "hero_lh_ur2.opus",
+      "hero_lh_ur3.opus",
+      "hero_lh_ur4.opus"
+    ]
+  },
+  "spine_lh_hs": {
+    "folder": "lh_ur",
+    "clips": [
+      "hero_lh_ur1.opus",
+      "hero_lh_ur2.opus",
+      "hero_lh_ur3.opus",
+      "hero_lh_ur4.opus"
+    ]
+  },
+  "spine_lhfr3": {
+    "folder": "lhfr_yn",
+    "clips": [
+      "hero_lhfr1.opus",
+      "hero_lhfr2.opus",
+      "hero_lhfr3.opus",
+      "hero_lhfr4.opus"
+    ]
+  },
+  "spine_lhfr4": {
+    "folder": "lhfr_yn",
+    "clips": [
+      "hero_lhfr1.opus",
+      "hero_lhfr2.opus",
+      "hero_lhfr3.opus",
+      "hero_lhfr4.opus"
+    ]
+  },
+  "spine_lhfr_yz1": {
+    "folder": "lhfr_yn",
+    "clips": [
+      "hero_lhfr1.opus",
+      "hero_lhfr2.opus",
+      "hero_lhfr3.opus",
+      "hero_lhfr4.opus"
+    ]
+  },
+  "spine_lhfr_cz": {
+    "folder": "lhfr_yn",
+    "clips": [
+      "hero_lhfr1.opus",
+      "hero_lhfr2.opus",
+      "hero_lhfr3.opus",
+      "hero_lhfr4.opus"
+    ]
+  },
+  "spine_lhfr0": {
+    "folder": "lhfr_yn",
+    "clips": [
+      "hero_lhfr1.opus",
+      "hero_lhfr2.opus",
+      "hero_lhfr3.opus",
+      "hero_lhfr4.opus"
+    ]
+  },
+  "spine_lhfr1": {
+    "folder": "lhfr_yn",
+    "clips": [
+      "hero_lhfr1.opus",
+      "hero_lhfr2.opus",
+      "hero_lhfr3.opus",
+      "hero_lhfr4.opus"
+    ]
+  },
+  "spine_lhfr2": {
+    "folder": "lhfr_yn",
+    "clips": [
+      "hero_lhfr1.opus",
+      "hero_lhfr2.opus",
+      "hero_lhfr3.opus",
+      "hero_lhfr4.opus"
+    ]
+  },
+  "spine_lh_ur": {
+    "folder": "lh_ur",
+    "clips": [
+      "hero_lh_ur1.opus",
+      "hero_lh_ur2.opus",
+      "hero_lh_ur3.opus",
+      "hero_lh_ur4.opus"
+    ]
+  },
+  "spine_lh_ur_plus": {
+    "folder": "lh_ur",
+    "clips": [
+      "hero_lh_ur1.opus",
+      "hero_lh_ur2.opus",
+      "hero_lh_ur3.opus",
+      "hero_lh_ur4.opus"
+    ]
+  },
+  "spine_lh_mr": {
+    "folder": "lh_ur",
+    "clips": [
+      "hero_lh_ur1.opus",
+      "hero_lh_ur2.opus",
+      "hero_lh_ur3.opus",
+      "hero_lh_ur4.opus"
+    ]
+  },
+  "spine_lh_cshs": {
+    "folder": "lh_ur",
+    "clips": [
+      "hero_lh_ur1.opus",
+      "hero_lh_ur2.opus",
+      "hero_lh_ur3.opus",
+      "hero_lh_ur4.opus"
+    ]
+  },
+  "spine_lj0": {
+    "folder": "lj_ur",
+    "clips": [
+      "hero_lj_ur1.opus",
+      "hero_lj_ur2.opus",
+      "hero_lj_ur3.opus",
+      "hero_lj_ur4.opus"
+    ]
+  },
+  "spine_lj_hs": {
+    "folder": "lj_ur",
+    "clips": [
+      "hero_lj_ur1.opus",
+      "hero_lj_ur2.opus",
+      "hero_lj_ur3.opus",
+      "hero_lj_ur4.opus"
+    ]
+  },
+  "spine_lj_np": {
+    "folder": "lj_ur",
+    "clips": [
+      "hero_lj_ur1.opus",
+      "hero_lj_ur2.opus",
+      "hero_lj_ur3.opus",
+      "hero_lj_ur4.opus"
+    ]
+  },
+  "spine_lj_ur": {
+    "folder": "lj_ur",
+    "clips": [
+      "hero_lj_ur1.opus",
+      "hero_lj_ur2.opus",
+      "hero_lj_ur3.opus",
+      "hero_lj_ur4.opus"
+    ]
+  },
+  "spine_lj_ur_plus": {
+    "folder": "lj_ur",
+    "clips": [
+      "hero_lj_ur1.opus",
+      "hero_lj_ur2.opus",
+      "hero_lj_ur3.opus",
+      "hero_lj_ur4.opus"
+    ]
+  },
+  "spine_lj_mr": {
+    "folder": "lj_ur",
+    "clips": [
+      "hero_lj_ur1.opus",
+      "hero_lj_ur2.opus",
+      "hero_lj_ur3.opus",
+      "hero_lj_ur4.opus"
+    ]
+  },
+  "spine_lj_cshs": {
+    "folder": "lj_ur",
+    "clips": [
+      "hero_lj_ur1.opus",
+      "hero_lj_ur2.opus",
+      "hero_lj_ur3.opus",
+      "hero_lj_ur4.opus"
+    ]
+  },
+  "spine_ll0": {
+    "folder": "ll_ur",
+    "clips": [
+      "hero_ll_ur1.opus",
+      "hero_ll_ur2.opus",
+      "hero_ll_ur3.opus",
+      "hero_ll_ur4.opus"
+    ]
+  },
+  "spine_ll_hs": {
+    "folder": "ll_ur",
+    "clips": [
+      "hero_ll_ur1.opus",
+      "hero_ll_ur2.opus",
+      "hero_ll_ur3.opus",
+      "hero_ll_ur4.opus"
+    ]
+  },
+  "spine_lls_cz": {
+    "folder": "lls",
+    "clips": [
+      "hero_lls1.opus",
+      "hero_lls2.opus",
+      "hero_lls3.opus",
+      "hero_lls4.opus"
+    ]
+  },
+  "spine_lls0": {
+    "folder": "lls",
+    "clips": [
+      "hero_lls1.opus",
+      "hero_lls2.opus",
+      "hero_lls3.opus",
+      "hero_lls4.opus"
+    ]
+  },
+  "spine_lls1": {
+    "folder": "lls",
+    "clips": [
+      "hero_lls1.opus",
+      "hero_lls2.opus",
+      "hero_lls3.opus",
+      "hero_lls4.opus"
+    ]
+  },
+  "spine_lls2": {
+    "folder": "lls",
+    "clips": [
+      "hero_lls1.opus",
+      "hero_lls2.opus",
+      "hero_lls3.opus",
+      "hero_lls4.opus"
+    ]
+  },
+  "spine_lls_yz1": {
+    "folder": "lls",
+    "clips": [
+      "hero_lls1.opus",
+      "hero_lls2.opus",
+      "hero_lls3.opus",
+      "hero_lls4.opus"
+    ]
+  },
+  "spine_ll_ur": {
+    "folder": "ll_ur",
+    "clips": [
+      "hero_ll_ur1.opus",
+      "hero_ll_ur2.opus",
+      "hero_ll_ur3.opus",
+      "hero_ll_ur4.opus"
+    ]
+  },
+  "spine_ll_ur_plus": {
+    "folder": "ll_ur",
+    "clips": [
+      "hero_ll_ur1.opus",
+      "hero_ll_ur2.opus",
+      "hero_ll_ur3.opus",
+      "hero_ll_ur4.opus"
+    ]
+  },
+  "spine_ll_mr": {
+    "folder": "ll_ur",
+    "clips": [
+      "hero_ll_ur1.opus",
+      "hero_ll_ur2.opus",
+      "hero_ll_ur3.opus",
+      "hero_ll_ur4.opus"
+    ]
+  },
+  "spine_ll_cshs": {
+    "folder": "ll_ur",
+    "clips": [
+      "hero_ll_ur1.opus",
+      "hero_ll_ur2.opus",
+      "hero_ll_ur3.opus",
+      "hero_ll_ur4.opus"
+    ]
+  },
+  "spine_lxf_cz": {
+    "folder": "lxf",
+    "clips": [
+      "hero_lxf1.opus",
+      "hero_lxf2.opus",
+      "hero_lxf3.opus",
+      "hero_lxf4.opus"
+    ]
+  },
+  "spine_lxf0": {
+    "folder": "lxf",
+    "clips": [
+      "hero_lxf1.opus",
+      "hero_lxf2.opus",
+      "hero_lxf3.opus",
+      "hero_lxf4.opus"
+    ]
+  },
+  "spine_lxf1": {
+    "folder": "lxf",
+    "clips": [
+      "hero_lxf1.opus",
+      "hero_lxf2.opus",
+      "hero_lxf3.opus",
+      "hero_lxf4.opus"
+    ]
+  },
+  "spine_lxf2": {
+    "folder": "lxf",
+    "clips": [
+      "hero_lxf1.opus",
+      "hero_lxf2.opus",
+      "hero_lxf3.opus",
+      "hero_lxf4.opus"
+    ]
+  },
+  "spine_lxf_yz1": {
+    "folder": "lxf",
+    "clips": [
+      "hero_lxf1.opus",
+      "hero_lxf2.opus",
+      "hero_lxf3.opus",
+      "hero_lxf4.opus"
+    ]
+  },
+  "spine_mds_cz": {
+    "folder": "mds",
+    "clips": [
+      "hero_mds1.opus",
+      "hero_mds2.opus",
+      "hero_mds3.opus",
+      "hero_mds4.opus"
+    ]
+  },
+  "spine_mds0": {
+    "folder": "mds",
+    "clips": [
+      "hero_mds1.opus",
+      "hero_mds2.opus",
+      "hero_mds3.opus",
+      "hero_mds4.opus"
+    ]
+  },
+  "spine_mds1": {
+    "folder": "mds",
+    "clips": [
+      "hero_mds1.opus",
+      "hero_mds2.opus",
+      "hero_mds3.opus",
+      "hero_mds4.opus"
+    ]
+  },
+  "spine_mds2": {
+    "folder": "mds",
+    "clips": [
+      "hero_mds1.opus",
+      "hero_mds2.opus",
+      "hero_mds3.opus",
+      "hero_mds4.opus"
+    ]
+  },
+  "spine_mds_yz1": {
+    "folder": "mds",
+    "clips": [
+      "hero_mds1.opus",
+      "hero_mds2.opus",
+      "hero_mds3.opus",
+      "hero_mds4.opus"
+    ]
+  },
+  "spine_mjl0": {
+    "folder": "mjl",
+    "clips": [
+      "hero_mjl1.opus",
+      "hero_mjl2.opus",
+      "hero_mjl3.opus",
+      "hero_mjl4.opus"
+    ]
+  },
+  "spine_mjl1": {
+    "folder": "mjl",
+    "clips": [
+      "hero_mjl1.opus",
+      "hero_mjl2.opus",
+      "hero_mjl3.opus",
+      "hero_mjl4.opus"
+    ]
+  },
+  "spine_mjl2": {
+    "folder": "mjl",
+    "clips": [
+      "hero_mjl1.opus",
+      "hero_mjl2.opus",
+      "hero_mjl3.opus",
+      "hero_mjl4.opus"
+    ]
+  },
+  "spine_mjl_yz1": {
+    "folder": "mjl",
+    "clips": [
+      "hero_mjl1.opus",
+      "hero_mjl2.opus",
+      "hero_mjl3.opus",
+      "hero_mjl4.opus"
+    ]
+  },
+  "spine_mjz0": {
+    "folder": "mjz_ur",
+    "clips": [
+      "hero_mjz_ur1.opus",
+      "hero_mjz_ur2.opus",
+      "hero_mjz_ur3.opus",
+      "hero_mjz_ur4.opus"
+    ]
+  },
+  "spine_mjz1": {
+    "folder": "mjz_ur",
+    "clips": [
+      "hero_mjz_ur1.opus",
+      "hero_mjz_ur2.opus",
+      "hero_mjz_ur3.opus",
+      "hero_mjz_ur4.opus"
+    ]
+  },
+  "spine_mjz2": {
+    "folder": "mjz_ur",
+    "clips": [
+      "hero_mjz_ur1.opus",
+      "hero_mjz_ur2.opus",
+      "hero_mjz_ur3.opus",
+      "hero_mjz_ur4.opus"
+    ]
+  },
+  "spine_mjz_hs": {
+    "folder": "mjz_ur",
+    "clips": [
+      "hero_mjz_ur1.opus",
+      "hero_mjz_ur2.opus",
+      "hero_mjz_ur3.opus",
+      "hero_mjz_ur4.opus"
+    ]
+  },
+  "spine_mjz_np": {
+    "folder": "mjz_ur",
+    "clips": [
+      "hero_mjz_ur1.opus",
+      "hero_mjz_ur2.opus",
+      "hero_mjz_ur3.opus",
+      "hero_mjz_ur4.opus"
+    ]
+  },
+  "spine_mjz_ur": {
+    "folder": "mjz_ur",
+    "clips": [
+      "hero_mjz_ur1.opus",
+      "hero_mjz_ur2.opus",
+      "hero_mjz_ur3.opus",
+      "hero_mjz_ur4.opus"
+    ]
+  },
+  "spine_mjz_ur_plus": {
+    "folder": "mjz_ur",
+    "clips": [
+      "hero_mjz_ur1.opus",
+      "hero_mjz_ur2.opus",
+      "hero_mjz_ur3.opus",
+      "hero_mjz_ur4.opus"
+    ]
+  },
+  "spine_mjz_mr": {
+    "folder": "mjz_ur",
+    "clips": [
+      "hero_mjz_ur1.opus",
+      "hero_mjz_ur2.opus",
+      "hero_mjz_ur3.opus",
+      "hero_mjz_ur4.opus"
+    ]
+  },
+  "spine_mjz_cshs": {
+    "folder": "mjz_ur",
+    "clips": [
+      "hero_mjz_ur1.opus",
+      "hero_mjz_ur2.opus",
+      "hero_mjz_ur3.opus",
+      "hero_mjz_ur4.opus"
+    ]
+  },
+  "spine_hds0": {
+    "folder": "mwhds",
+    "clips": [
+      "hero_mwhds1.opus",
+      "hero_mwhds2.opus",
+      "hero_mwhds3.opus",
+      "hero_mwhds4.opus"
+    ]
+  },
+  "spine_hds_cz": {
+    "folder": "mwhds",
+    "clips": [
+      "hero_mwhds1.opus",
+      "hero_mwhds2.opus",
+      "hero_mwhds3.opus",
+      "hero_mwhds4.opus"
+    ]
+  },
+  "spine_hds1": {
+    "folder": "mwhds",
+    "clips": [
+      "hero_mwhds1.opus",
+      "hero_mwhds2.opus",
+      "hero_mwhds3.opus",
+      "hero_mwhds4.opus"
+    ]
+  },
+  "spine_hds2": {
+    "folder": "mwhds",
+    "clips": [
+      "hero_mwhds1.opus",
+      "hero_mwhds2.opus",
+      "hero_mwhds3.opus",
+      "hero_mwhds4.opus"
+    ]
+  },
+  "spine_hds_yz1": {
+    "folder": "mwhds",
+    "clips": [
+      "hero_mwhds1.opus",
+      "hero_mwhds2.opus",
+      "hero_mwhds3.opus",
+      "hero_mwhds4.opus"
+    ]
+  },
+  "spine_my0": {
+    "folder": "my",
+    "clips": [
+      "hero_my1.opus",
+      "hero_my2.opus",
+      "hero_my3.opus",
+      "hero_my4.opus"
+    ]
+  },
+  "spine_nk_cz": {
+    "folder": "nk",
+    "clips": [
+      "hero_nk1.opus",
+      "hero_nk2.opus",
+      "hero_nk3.opus",
+      "hero_nk4.opus"
+    ]
+  },
+  "spine_nk0": {
+    "folder": "nk",
+    "clips": [
+      "hero_nk1.opus",
+      "hero_nk2.opus",
+      "hero_nk3.opus",
+      "hero_nk4.opus"
+    ]
+  },
+  "spine_nk1": {
+    "folder": "nk",
+    "clips": [
+      "hero_nk1.opus",
+      "hero_nk2.opus",
+      "hero_nk3.opus",
+      "hero_nk4.opus"
+    ]
+  },
+  "spine_nk2": {
+    "folder": "nk",
+    "clips": [
+      "hero_nk1.opus",
+      "hero_nk2.opus",
+      "hero_nk3.opus",
+      "hero_nk4.opus"
+    ]
+  },
+  "spine_nks_cz": {
+    "folder": "nks",
+    "clips": [
+      "hero_nks1.opus",
+      "hero_nks2.opus",
+      "hero_nks3.opus",
+      "hero_nks4.opus"
+    ]
+  },
+  "spine_nks0": {
+    "folder": "nks",
+    "clips": [
+      "hero_nks1.opus",
+      "hero_nks2.opus",
+      "hero_nks3.opus",
+      "hero_nks4.opus"
+    ]
+  },
+  "spine_nks1": {
+    "folder": "nks",
+    "clips": [
+      "hero_nks1.opus",
+      "hero_nks2.opus",
+      "hero_nks3.opus",
+      "hero_nks4.opus"
+    ]
+  },
+  "spine_nks2": {
+    "folder": "nks",
+    "clips": [
+      "hero_nks1.opus",
+      "hero_nks2.opus",
+      "hero_nks3.opus",
+      "hero_nks4.opus"
+    ]
+  },
+  "spine_nmxs_cz": {
+    "folder": "nmxs",
+    "clips": [
+      "hero_nmxs1.opus",
+      "hero_nmxs2.opus",
+      "hero_nmxs3.opus",
+      "hero_nmxs4.opus"
+    ]
+  },
+  "spine_nmxs0": {
+    "folder": "nmxs",
+    "clips": [
+      "hero_nmxs1.opus",
+      "hero_nmxs2.opus",
+      "hero_nmxs3.opus",
+      "hero_nmxs4.opus"
+    ]
+  },
+  "spine_nmxs1": {
+    "folder": "nmxs",
+    "clips": [
+      "hero_nmxs1.opus",
+      "hero_nmxs2.opus",
+      "hero_nmxs3.opus",
+      "hero_nmxs4.opus"
+    ]
+  },
+  "spine_nmxs2": {
+    "folder": "nmxs",
+    "clips": [
+      "hero_nmxs1.opus",
+      "hero_nmxs2.opus",
+      "hero_nmxs3.opus",
+      "hero_nmxs4.opus"
+    ]
+  },
+  "spine_nmxs_yz": {
+    "folder": "nmxs",
+    "clips": [
+      "hero_nmxs1.opus",
+      "hero_nmxs2.opus",
+      "hero_nmxs3.opus",
+      "hero_nmxs4.opus"
+    ]
+  },
+  "spine_nt_cz": {
+    "folder": "nt",
+    "clips": [
+      "hero_nt1.opus",
+      "hero_nt2.opus",
+      "hero_nt3.opus",
+      "hero_nt4.opus"
+    ]
+  },
+  "spine_nt0": {
+    "folder": "nt",
+    "clips": [
+      "hero_nt1.opus",
+      "hero_nt2.opus",
+      "hero_nt3.opus",
+      "hero_nt4.opus"
+    ]
+  },
+  "spine_nt1": {
+    "folder": "nt",
+    "clips": [
+      "hero_nt1.opus",
+      "hero_nt2.opus",
+      "hero_nt3.opus",
+      "hero_nt4.opus"
+    ]
+  },
+  "spine_nt2": {
+    "folder": "nt",
+    "clips": [
+      "hero_nt1.opus",
+      "hero_nt2.opus",
+      "hero_nt3.opus",
+      "hero_nt4.opus"
+    ]
+  },
+  "spine_nt_yz1": {
+    "folder": "nt",
+    "clips": [
+      "hero_nt1.opus",
+      "hero_nt2.opus",
+      "hero_nt3.opus",
+      "hero_nt4.opus"
+    ]
+  },
+  "spine_pdl_cz": {
+    "folder": "pdl",
+    "clips": [
+      "hero_pdl1.opus",
+      "hero_pdl2.opus",
+      "hero_pdl3.opus",
+      "hero_pdl4.opus"
+    ]
+  },
+  "spine_pdl0": {
+    "folder": "pdl",
+    "clips": [
+      "hero_pdl1.opus",
+      "hero_pdl2.opus",
+      "hero_pdl3.opus",
+      "hero_pdl4.opus"
+    ]
+  },
+  "spine_pdl1": {
+    "folder": "pdl",
+    "clips": [
+      "hero_pdl1.opus",
+      "hero_pdl2.opus",
+      "hero_pdl3.opus",
+      "hero_pdl4.opus"
+    ]
+  },
+  "spine_pdl2": {
+    "folder": "pdl",
+    "clips": [
+      "hero_pdl1.opus",
+      "hero_pdl2.opus",
+      "hero_pdl3.opus",
+      "hero_pdl4.opus"
+    ]
+  },
+  "spine_pdl_yz1": {
+    "folder": "pdl",
+    "clips": [
+      "hero_pdl1.opus",
+      "hero_pdl2.opus",
+      "hero_pdl3.opus",
+      "hero_pdl4.opus"
+    ]
+  },
+  "spine_qbt0": {
+    "folder": "qbt_ur",
+    "clips": [
+      "hero_qbt1.opus",
+      "hero_qbt2.opus",
+      "hero_qbt3.opus",
+      "hero_qbt4.opus"
+    ]
+  },
+  "spine_qbt1": {
+    "folder": "qbt_ur",
+    "clips": [
+      "hero_qbt1.opus",
+      "hero_qbt2.opus",
+      "hero_qbt3.opus",
+      "hero_qbt4.opus"
+    ]
+  },
+  "spine_qbt2": {
+    "folder": "qbt_ur",
+    "clips": [
+      "hero_qbt1.opus",
+      "hero_qbt2.opus",
+      "hero_qbt3.opus",
+      "hero_qbt4.opus"
+    ]
+  },
+  "spine_qbt3": {
+    "folder": "qbt_ur",
+    "clips": [
+      "hero_qbt1.opus",
+      "hero_qbt2.opus",
+      "hero_qbt3.opus",
+      "hero_qbt4.opus"
+    ]
+  },
+  "spine_qbt_hs": {
+    "folder": "qbt_ur",
+    "clips": [
+      "hero_qbt1.opus",
+      "hero_qbt2.opus",
+      "hero_qbt3.opus",
+      "hero_qbt4.opus"
+    ]
+  },
+  "spine_qbt_np": {
+    "folder": "qbt_ur",
+    "clips": [
+      "hero_qbt1.opus",
+      "hero_qbt2.opus",
+      "hero_qbt3.opus",
+      "hero_qbt4.opus"
+    ]
+  },
+  "spine_qbt_bdmy": {
+    "folder": "qbt_ur",
+    "clips": [
+      "hero_qbt1.opus",
+      "hero_qbt2.opus",
+      "hero_qbt3.opus",
+      "hero_qbt4.opus"
+    ]
+  },
+  "spine_qbt_ur": {
+    "folder": "qbt_ur",
+    "clips": [
+      "hero_qbt1.opus",
+      "hero_qbt2.opus",
+      "hero_qbt3.opus",
+      "hero_qbt4.opus"
+    ]
+  },
+  "spine_qbt_sp": {
+    "folder": "qbt_ur",
+    "clips": [
+      "hero_qbt1.opus",
+      "hero_qbt2.opus",
+      "hero_qbt3.opus",
+      "hero_qbt4.opus"
+    ]
+  },
+  "spine_qbt_ur_plus": {
+    "folder": "qbt_ur",
+    "clips": [
+      "hero_qbt1.opus",
+      "hero_qbt2.opus",
+      "hero_qbt3.opus",
+      "hero_qbt4.opus"
+    ]
+  },
+  "spine_qbt_mr": {
+    "folder": "qbt_ur",
+    "clips": [
+      "hero_qbt1.opus",
+      "hero_qbt2.opus",
+      "hero_qbt3.opus",
+      "hero_qbt4.opus"
+    ]
+  },
+  "spine_qbt_cshs": {
+    "folder": "qbt_ur",
+    "clips": [
+      "hero_qbt1.opus",
+      "hero_qbt2.opus",
+      "hero_qbt3.opus",
+      "hero_qbt4.opus"
+    ]
+  },
+  "spine_r3": {
+    "folder": "r_yn",
+    "clips": [
+      "hero_r1.opus",
+      "hero_r2.opus",
+      "hero_r3.opus",
+      "hero_r4.opus"
+    ]
+  },
+  "spine_r4": {
+    "folder": "r_yn",
+    "clips": [
+      "hero_r1.opus",
+      "hero_r2.opus",
+      "hero_r3.opus",
+      "hero_r4.opus"
+    ]
+  },
+  "spine_r_bdmy": {
+    "folder": "r_yn",
+    "clips": [
+      "hero_r1.opus",
+      "hero_r2.opus",
+      "hero_r3.opus",
+      "hero_r4.opus"
+    ]
+  },
+  "spine_r_yz1": {
+    "folder": "r_yn",
+    "clips": [
+      "hero_r1.opus",
+      "hero_r2.opus",
+      "hero_r3.opus",
+      "hero_r4.opus"
+    ]
+  },
+  "spine_r_hs": {
+    "folder": "r_yn",
+    "clips": [
+      "hero_r1.opus",
+      "hero_r2.opus",
+      "hero_r3.opus",
+      "hero_r4.opus"
+    ]
+  },
+  "spine_r_ur": {
+    "folder": "r_yn",
+    "clips": [
+      "hero_r1.opus",
+      "hero_r2.opus",
+      "hero_r3.opus",
+      "hero_r4.opus"
+    ]
+  },
+  "spine_r_ur_plus": {
+    "folder": "r_yn",
+    "clips": [
+      "hero_r1.opus",
+      "hero_r2.opus",
+      "hero_r3.opus",
+      "hero_r4.opus"
+    ]
+  },
+  "spine_r_mr": {
+    "folder": "r_yn",
+    "clips": [
+      "hero_r1.opus",
+      "hero_r2.opus",
+      "hero_r3.opus",
+      "hero_r4.opus"
+    ]
+  },
+  "spine_r_cshs": {
+    "folder": "r_yn",
+    "clips": [
+      "hero_r1.opus",
+      "hero_r2.opus",
+      "hero_r3.opus",
+      "hero_r4.opus"
+    ]
+  },
+  "spine_r1": {
+    "folder": "r_yn",
+    "clips": [
+      "hero_r1.opus",
+      "hero_r2.opus",
+      "hero_r3.opus",
+      "hero_r4.opus"
+    ]
+  },
+  "spine_r2": {
+    "folder": "r_yn",
+    "clips": [
+      "hero_r1.opus",
+      "hero_r2.opus",
+      "hero_r3.opus",
+      "hero_r4.opus"
+    ]
+  },
+  "spine_r0": {
+    "folder": "r_yn",
+    "clips": [
+      "hero_r1.opus",
+      "hero_r2.opus",
+      "hero_r3.opus",
+      "hero_r4.opus"
+    ]
+  },
+  "spine_r_np": {
+    "folder": "r_yn",
+    "clips": [
+      "hero_r1.opus",
+      "hero_r2.opus",
+      "hero_r3.opus",
+      "hero_r4.opus"
+    ]
+  },
+  "spine_sdns0": {
+    "folder": "sdns_ur",
+    "clips": [
+      "hero_sdns_ur1.opus",
+      "hero_sdns_ur2.opus",
+      "hero_sdns_ur3.opus",
+      "hero_sdns_ur4.opus"
+    ]
+  },
+  "spine_sdns1": {
+    "folder": "sdns_ur",
+    "clips": [
+      "hero_sdns_ur1.opus",
+      "hero_sdns_ur2.opus",
+      "hero_sdns_ur3.opus",
+      "hero_sdns_ur4.opus"
+    ]
+  },
+  "spine_sdns2": {
+    "folder": "sdns_ur",
+    "clips": [
+      "hero_sdns_ur1.opus",
+      "hero_sdns_ur2.opus",
+      "hero_sdns_ur3.opus",
+      "hero_sdns_ur4.opus"
+    ]
+  },
+  "spine_sdns_ur": {
+    "folder": "sdns_ur",
+    "clips": [
+      "hero_sdns_ur1.opus",
+      "hero_sdns_ur2.opus",
+      "hero_sdns_ur3.opus",
+      "hero_sdns_ur4.opus"
+    ]
+  },
+  "spine_sqe0": {
+    "folder": "sqe_ur",
+    "clips": [
+      "hero_sqe1.opus",
+      "hero_sqe2.opus",
+      "hero_sqe3.opus",
+      "hero_sqe4.opus"
+    ]
+  },
+  "spine_sqe1": {
+    "folder": "sqe_ur",
+    "clips": [
+      "hero_sqe1.opus",
+      "hero_sqe2.opus",
+      "hero_sqe3.opus",
+      "hero_sqe4.opus"
+    ]
+  },
+  "spine_sqe2": {
+    "folder": "sqe_ur",
+    "clips": [
+      "hero_sqe1.opus",
+      "hero_sqe2.opus",
+      "hero_sqe3.opus",
+      "hero_sqe4.opus"
+    ]
+  },
+  "spine_sqe_hs": {
+    "folder": "sqe_ur",
+    "clips": [
+      "hero_sqe1.opus",
+      "hero_sqe2.opus",
+      "hero_sqe3.opus",
+      "hero_sqe4.opus"
+    ]
+  },
+  "spine_sqe_qkjs": {
+    "folder": "sqe_ur",
+    "clips": [
+      "hero_sqe1.opus",
+      "hero_sqe2.opus",
+      "hero_sqe3.opus",
+      "hero_sqe4.opus"
+    ]
+  },
+  "spine_sqe_np": {
+    "folder": "sqe_ur",
+    "clips": [
+      "hero_sqe1.opus",
+      "hero_sqe2.opus",
+      "hero_sqe3.opus",
+      "hero_sqe4.opus"
+    ]
+  },
+  "spine_sqe_bdmy": {
+    "folder": "sqe_ur",
+    "clips": [
+      "hero_sqe1.opus",
+      "hero_sqe2.opus",
+      "hero_sqe3.opus",
+      "hero_sqe4.opus"
+    ]
+  },
+  "spine_sqe_ur": {
+    "folder": "sqe_ur",
+    "clips": [
+      "hero_sqe1.opus",
+      "hero_sqe2.opus",
+      "hero_sqe3.opus",
+      "hero_sqe4.opus"
+    ]
+  },
+  "spine_sqe_ur_plus": {
+    "folder": "sqe_ur",
+    "clips": [
+      "hero_sqe1.opus",
+      "hero_sqe2.opus",
+      "hero_sqe3.opus",
+      "hero_sqe4.opus"
+    ]
+  },
+  "spine_sqe_mr": {
+    "folder": "sqe_ur",
+    "clips": [
+      "hero_sqe1.opus",
+      "hero_sqe2.opus",
+      "hero_sqe3.opus",
+      "hero_sqe4.opus"
+    ]
+  },
+  "spine_sqe_cshs": {
+    "folder": "sqe_ur",
+    "clips": [
+      "hero_sqe1.opus",
+      "hero_sqe2.opus",
+      "hero_sqe3.opus",
+      "hero_sqe4.opus"
+    ]
+  },
+  "spine_syz0": {
+    "folder": "syz_ur",
+    "clips": [
+      "hero_syz1.opus",
+      "hero_syz2.opus",
+      "hero_syz3.opus",
+      "hero_syz4.opus"
+    ]
+  },
+  "spine_syz1": {
+    "folder": "syz_ur",
+    "clips": [
+      "hero_syz1.opus",
+      "hero_syz2.opus",
+      "hero_syz3.opus",
+      "hero_syz4.opus"
+    ]
+  },
+  "spine_syz2": {
+    "folder": "syz_ur",
+    "clips": [
+      "hero_syz1.opus",
+      "hero_syz2.opus",
+      "hero_syz3.opus",
+      "hero_syz4.opus"
+    ]
+  },
+  "spine_syz_hs": {
+    "folder": "syz_ur",
+    "clips": [
+      "hero_syz1.opus",
+      "hero_syz2.opus",
+      "hero_syz3.opus",
+      "hero_syz4.opus"
+    ]
+  },
+  "spine_syz_np": {
+    "folder": "syz_ur",
+    "clips": [
+      "hero_syz1.opus",
+      "hero_syz2.opus",
+      "hero_syz3.opus",
+      "hero_syz4.opus"
+    ]
+  },
+  "spine_syz_ur": {
+    "folder": "syz_ur",
+    "clips": [
+      "hero_syz1.opus",
+      "hero_syz2.opus",
+      "hero_syz3.opus",
+      "hero_syz4.opus"
+    ]
+  },
+  "spine_syz_ur_plus": {
+    "folder": "syz_ur",
+    "clips": [
+      "hero_syz1.opus",
+      "hero_syz2.opus",
+      "hero_syz3.opus",
+      "hero_syz4.opus"
+    ]
+  },
+  "spine_syz_mr": {
+    "folder": "syz_ur",
+    "clips": [
+      "hero_syz1.opus",
+      "hero_syz2.opus",
+      "hero_syz3.opus",
+      "hero_syz4.opus"
+    ]
+  },
+  "spine_syz_cshs": {
+    "folder": "syz_ur",
+    "clips": [
+      "hero_syz1.opus",
+      "hero_syz2.opus",
+      "hero_syz3.opus",
+      "hero_syz4.opus"
+    ]
+  },
+  "spine_tcz": {
+    "folder": "tcz",
+    "clips": [
+      "hero_tcz1.opus",
+      "hero_tcz2.opus",
+      "hero_tcz3.opus",
+      "hero_tcz4.opus"
+    ]
+  },
+  "spine_tcz_cshs": {
+    "folder": "tcz",
+    "clips": [
+      "hero_tcz1.opus",
+      "hero_tcz2.opus",
+      "hero_tcz3.opus",
+      "hero_tcz4.opus"
+    ]
+  },
+  "spine_txz": {
+    "folder": "txz",
+    "clips": [
+      "hero_txz1.opus",
+      "hero_txz2.opus",
+      "hero_txz3.opus",
+      "hero_txz4.opus"
+    ]
+  },
+  "spine_txz_cshs": {
+    "folder": "txz",
+    "clips": [
+      "hero_txz1.opus",
+      "hero_txz2.opus",
+      "hero_txz3.opus",
+      "hero_txz4.opus"
+    ]
+  },
+  "spine_txz_wytd": {
+    "folder": "txz",
+    "clips": [
+      "hero_txz1.opus",
+      "hero_txz2.opus",
+      "hero_txz3.opus",
+      "hero_txz4.opus"
+    ]
+  },
+  "spine_tzds_cz": {
+    "folder": "tzds",
+    "clips": [
+      "hero_tzds1.opus",
+      "hero_tzds2.opus",
+      "hero_tzds3.opus",
+      "hero_tzds4.opus"
+    ]
+  },
+  "spine_tzds0": {
+    "folder": "tzds",
+    "clips": [
+      "hero_tzds1.opus",
+      "hero_tzds2.opus",
+      "hero_tzds3.opus",
+      "hero_tzds4.opus"
+    ]
+  },
+  "spine_tzds1": {
+    "folder": "tzds",
+    "clips": [
+      "hero_tzds1.opus",
+      "hero_tzds2.opus",
+      "hero_tzds3.opus",
+      "hero_tzds4.opus"
+    ]
+  },
+  "spine_tzds2": {
+    "folder": "tzds",
+    "clips": [
+      "hero_tzds1.opus",
+      "hero_tzds2.opus",
+      "hero_tzds3.opus",
+      "hero_tzds4.opus"
+    ]
+  },
+  "spine_tzds3": {
+    "folder": "tzds",
+    "clips": [
+      "hero_tzds1.opus",
+      "hero_tzds2.opus",
+      "hero_tzds3.opus",
+      "hero_tzds4.opus"
+    ]
+  },
+  "spine_tzds_hs": {
+    "folder": "tzds",
+    "clips": [
+      "hero_tzds1.opus",
+      "hero_tzds2.opus",
+      "hero_tzds3.opus",
+      "hero_tzds4.opus"
+    ]
+  },
+  "spine_wejl_cz": {
+    "folder": "wejl",
+    "clips": [
+      "hero_wejl1.opus",
+      "hero_wejl2.opus",
+      "hero_wejl3.opus",
+      "hero_wejl4.opus"
+    ]
+  },
+  "spine_wejl0": {
+    "folder": "wejl",
+    "clips": [
+      "hero_wejl1.opus",
+      "hero_wejl2.opus",
+      "hero_wejl3.opus",
+      "hero_wejl4.opus"
+    ]
+  },
+  "spine_wejl1": {
+    "folder": "wejl",
+    "clips": [
+      "hero_wejl1.opus",
+      "hero_wejl2.opus",
+      "hero_wejl3.opus",
+      "hero_wejl4.opus"
+    ]
+  },
+  "spine_wejl2": {
+    "folder": "wejl",
+    "clips": [
+      "hero_wejl1.opus",
+      "hero_wejl2.opus",
+      "hero_wejl3.opus",
+      "hero_wejl4.opus"
+    ]
+  },
+  "spine_wejl_yz1": {
+    "folder": "wejl",
+    "clips": [
+      "hero_wejl1.opus",
+      "hero_wejl2.opus",
+      "hero_wejl3.opus",
+      "hero_wejl4.opus"
+    ]
+  },
+  "spine_wl_cz": {
+    "folder": "wl_sp",
+    "clips": [
+      "hero_wlsp1.opus",
+      "hero_wlsp2.opus",
+      "hero_wlsp3.opus",
+      "hero_wlsp4.opus"
+    ]
+  },
+  "spine_wl0": {
+    "folder": "wl_sp",
+    "clips": [
+      "hero_wlsp1.opus",
+      "hero_wlsp2.opus",
+      "hero_wlsp3.opus",
+      "hero_wlsp4.opus"
+    ]
+  },
+  "spine_wl1": {
+    "folder": "wl_sp",
+    "clips": [
+      "hero_wlsp1.opus",
+      "hero_wlsp2.opus",
+      "hero_wlsp3.opus",
+      "hero_wlsp4.opus"
+    ]
+  },
+  "spine_wl2": {
+    "folder": "wl_sp",
+    "clips": [
+      "hero_wlsp1.opus",
+      "hero_wlsp2.opus",
+      "hero_wlsp3.opus",
+      "hero_wlsp4.opus"
+    ]
+  },
+  "spine_wl_yz": {
+    "folder": "wl_sp",
+    "clips": [
+      "hero_wlsp1.opus",
+      "hero_wlsp2.opus",
+      "hero_wlsp3.opus",
+      "hero_wlsp4.opus"
+    ]
+  },
+  "spine_wl_sp": {
+    "folder": "wl_sp",
+    "clips": [
+      "hero_wlsp1.opus",
+      "hero_wlsp2.opus",
+      "hero_wlsp3.opus",
+      "hero_wlsp4.opus"
+    ]
+  },
+  "spine_wn_cz": {
+    "folder": "wn",
+    "clips": [
+      "hero_wn1.opus",
+      "hero_wn2.opus",
+      "hero_wn3.opus",
+      "hero_wn4.opus"
+    ]
+  },
+  "spine_wn0": {
+    "folder": "wn",
+    "clips": [
+      "hero_wn1.opus",
+      "hero_wn2.opus",
+      "hero_wn3.opus",
+      "hero_wn4.opus"
+    ]
+  },
+  "spine_wn1": {
+    "folder": "wn",
+    "clips": [
+      "hero_wn1.opus",
+      "hero_wn2.opus",
+      "hero_wn3.opus",
+      "hero_wn4.opus"
+    ]
+  },
+  "spine_wn2": {
+    "folder": "wn",
+    "clips": [
+      "hero_wn1.opus",
+      "hero_wn2.opus",
+      "hero_wn3.opus",
+      "hero_wn4.opus"
+    ]
+  },
+  "spine_wn_yz1": {
+    "folder": "wn",
+    "clips": [
+      "hero_wn1.opus",
+      "hero_wn2.opus",
+      "hero_wn3.opus",
+      "hero_wn4.opus"
+    ]
+  },
+  "spine_wns0": {
+    "folder": "wns_ur",
+    "clips": [
+      "hero_wns1.opus",
+      "hero_wns2.opus",
+      "hero_wns3.opus",
+      "hero_wns4.opus"
+    ]
+  },
+  "spine_wns1": {
+    "folder": "wns_ur",
+    "clips": [
+      "hero_wns1.opus",
+      "hero_wns2.opus",
+      "hero_wns3.opus",
+      "hero_wns4.opus"
+    ]
+  },
+  "spine_wns2": {
+    "folder": "wns_ur",
+    "clips": [
+      "hero_wns1.opus",
+      "hero_wns2.opus",
+      "hero_wns3.opus",
+      "hero_wns4.opus"
+    ]
+  },
+  "spine_wns_hs": {
+    "folder": "wns_ur",
+    "clips": [
+      "hero_wns1.opus",
+      "hero_wns2.opus",
+      "hero_wns3.opus",
+      "hero_wns4.opus"
+    ]
+  },
+  "spine_wns_ur": {
+    "folder": "wns_ur",
+    "clips": [
+      "hero_wns1.opus",
+      "hero_wns2.opus",
+      "hero_wns3.opus",
+      "hero_wns4.opus"
+    ]
+  },
+  "spine_wns_ur_plus": {
+    "folder": "wns_ur",
+    "clips": [
+      "hero_wns1.opus",
+      "hero_wns2.opus",
+      "hero_wns3.opus",
+      "hero_wns4.opus"
+    ]
+  },
+  "spine_wns_mr": {
+    "folder": "wns_ur",
+    "clips": [
+      "hero_wns1.opus",
+      "hero_wns2.opus",
+      "hero_wns3.opus",
+      "hero_wns4.opus"
+    ]
+  },
+  "spine_wns_cshs": {
+    "folder": "wns_ur",
+    "clips": [
+      "hero_wns1.opus",
+      "hero_wns2.opus",
+      "hero_wns3.opus",
+      "hero_wns4.opus"
+    ]
+  },
+  "spine_user_main_cz": {
+    "folder": "wu_jiang_ur",
+    "clips": [
+      "hero_user_wu_jiang1.opus",
+      "hero_user_wu_jiang2.opus",
+      "hero_user_wu_jiang3.opus",
+      "hero_user_wu_jiang4.opus"
+    ]
+  },
+  "spine_user_main0": {
+    "folder": "wu_jiang_ur",
+    "clips": [
+      "hero_user_wu_jiang1.opus",
+      "hero_user_wu_jiang2.opus",
+      "hero_user_wu_jiang3.opus",
+      "hero_user_wu_jiang4.opus"
+    ]
+  },
+  "spine_user_yz1": {
+    "folder": "wu_jiang_ur",
+    "clips": [
+      "hero_user_wu_jiang1.opus",
+      "hero_user_wu_jiang2.opus",
+      "hero_user_wu_jiang3.opus",
+      "hero_user_wu_jiang4.opus"
+    ]
+  },
+  "spine_user_main_yz1": {
+    "folder": "wu_jiang_ur",
+    "clips": [
+      "hero_user_wu_jiang1.opus",
+      "hero_user_wu_jiang2.opus",
+      "hero_user_wu_jiang3.opus",
+      "hero_user_wu_jiang4.opus"
+    ]
+  },
+  "spine_user_main_wsj1": {
+    "folder": "wu_jiang_ur",
+    "clips": [
+      "hero_user_wu_jiang1.opus",
+      "hero_user_wu_jiang2.opus",
+      "hero_user_wu_jiang3.opus",
+      "hero_user_wu_jiang4.opus"
+    ]
+  },
+  "spine_user_cj1": {
+    "folder": "wu_jiang_ur",
+    "clips": [
+      "hero_user_wu_jiang1.opus",
+      "hero_user_wu_jiang2.opus",
+      "hero_user_wu_jiang3.opus",
+      "hero_user_wu_jiang4.opus"
+    ]
+  },
+  "spine_user_yy0": {
+    "folder": "wu_jiang_ur",
+    "clips": [
+      "hero_user_wu_jiang1.opus",
+      "hero_user_wu_jiang2.opus",
+      "hero_user_wu_jiang3.opus",
+      "hero_user_wu_jiang4.opus"
+    ]
+  },
+  "spine_user_ur": {
+    "folder": "wu_jiang_ur",
+    "clips": [
+      "hero_user_wu_jiang1.opus",
+      "hero_user_wu_jiang2.opus",
+      "hero_user_wu_jiang3.opus",
+      "hero_user_wu_jiang4.opus"
+    ]
+  },
+  "spine_user_hs": {
+    "folder": "wu_jiang_ur",
+    "clips": [
+      "hero_user_wu_jiang1.opus",
+      "hero_user_wu_jiang2.opus",
+      "hero_user_wu_jiang3.opus",
+      "hero_user_wu_jiang4.opus"
+    ]
+  },
+  "spine_user_dgf": {
+    "folder": "wu_jiang_ur",
+    "clips": [
+      "hero_user_wu_jiang1.opus",
+      "hero_user_wu_jiang2.opus",
+      "hero_user_wu_jiang3.opus",
+      "hero_user_wu_jiang4.opus"
+    ]
+  },
+  "spine_user_wsj2": {
+    "folder": "wu_jiang_ur",
+    "clips": [
+      "hero_user_wu_jiang1.opus",
+      "hero_user_wu_jiang2.opus",
+      "hero_user_wu_jiang3.opus",
+      "hero_user_wu_jiang4.opus"
+    ]
+  },
+  "spine_user_sd": {
+    "folder": "wu_jiang_ur",
+    "clips": [
+      "hero_user_wu_jiang1.opus",
+      "hero_user_wu_jiang2.opus",
+      "hero_user_wu_jiang3.opus",
+      "hero_user_wu_jiang4.opus"
+    ]
+  },
+  "spine_user_cjxn": {
+    "folder": "wu_jiang_ur",
+    "clips": [
+      "hero_user_wu_jiang1.opus",
+      "hero_user_wu_jiang2.opus",
+      "hero_user_wu_jiang3.opus",
+      "hero_user_wu_jiang4.opus"
+    ]
+  },
+  "spine_user_zdts": {
+    "folder": "wu_jiang_ur",
+    "clips": [
+      "hero_user_wu_jiang1.opus",
+      "hero_user_wu_jiang2.opus",
+      "hero_user_wu_jiang3.opus",
+      "hero_user_wu_jiang4.opus"
+    ]
+  },
+  "spine_user_np": {
+    "folder": "wu_jiang_ur",
+    "clips": [
+      "hero_user_wu_jiang1.opus",
+      "hero_user_wu_jiang2.opus",
+      "hero_user_wu_jiang3.opus",
+      "hero_user_wu_jiang4.opus"
+    ]
+  },
+  "spine_user_gej": {
+    "folder": "wu_jiang_ur",
+    "clips": [
+      "hero_user_wu_jiang1.opus",
+      "hero_user_wu_jiang2.opus",
+      "hero_user_wu_jiang3.opus",
+      "hero_user_wu_jiang4.opus"
+    ]
+  },
+  "spine_user_sdsz": {
+    "folder": "wu_jiang_ur",
+    "clips": [
+      "hero_user_wu_jiang1.opus",
+      "hero_user_wu_jiang2.opus",
+      "hero_user_wu_jiang3.opus",
+      "hero_user_wu_jiang4.opus"
+    ]
+  },
+  "spine_user_cjxl": {
+    "folder": "wu_jiang_ur",
+    "clips": [
+      "hero_user_wu_jiang1.opus",
+      "hero_user_wu_jiang2.opus",
+      "hero_user_wu_jiang3.opus",
+      "hero_user_wu_jiang4.opus"
+    ]
+  },
+  "spine_user_sylq": {
+    "folder": "wu_jiang_ur",
+    "clips": [
+      "hero_user_wu_jiang1.opus",
+      "hero_user_wu_jiang2.opus",
+      "hero_user_wu_jiang3.opus",
+      "hero_user_wu_jiang4.opus"
+    ]
+  },
+  "spine_user_wsj3": {
+    "folder": "wu_jiang_ur",
+    "clips": [
+      "hero_user_wu_jiang1.opus",
+      "hero_user_wu_jiang2.opus",
+      "hero_user_wu_jiang3.opus",
+      "hero_user_wu_jiang4.opus"
+    ]
+  },
+  "spine_user_sd2023": {
+    "folder": "wu_jiang_ur",
+    "clips": [
+      "hero_user_wu_jiang1.opus",
+      "hero_user_wu_jiang2.opus",
+      "hero_user_wu_jiang3.opus",
+      "hero_user_wu_jiang4.opus"
+    ]
+  },
+  "spine_user_cj2023": {
+    "folder": "wu_jiang_ur",
+    "clips": [
+      "hero_user_wu_jiang1.opus",
+      "hero_user_wu_jiang2.opus",
+      "hero_user_wu_jiang3.opus",
+      "hero_user_wu_jiang4.opus"
+    ]
+  },
+  "spine_user_wsj2024": {
+    "folder": "wu_jiang_ur",
+    "clips": [
+      "hero_user_wu_jiang1.opus",
+      "hero_user_wu_jiang2.opus",
+      "hero_user_wu_jiang3.opus",
+      "hero_user_wu_jiang4.opus"
+    ]
+  },
+  "spine_user_sdxl": {
+    "folder": "wu_jiang_ur",
+    "clips": [
+      "hero_user_wu_jiang1.opus",
+      "hero_user_wu_jiang2.opus",
+      "hero_user_wu_jiang3.opus",
+      "hero_user_wu_jiang4.opus"
+    ]
+  },
+  "spine_user_cj2024": {
+    "folder": "wu_jiang_ur",
+    "clips": [
+      "hero_user_wu_jiang1.opus",
+      "hero_user_wu_jiang2.opus",
+      "hero_user_wu_jiang3.opus",
+      "hero_user_wu_jiang4.opus"
+    ]
+  },
+  "spine_user_ur_plus": {
+    "folder": "wu_jiang_ur",
+    "clips": [
+      "hero_user_wu_jiang1.opus",
+      "hero_user_wu_jiang2.opus",
+      "hero_user_wu_jiang3.opus",
+      "hero_user_wu_jiang4.opus"
+    ]
+  },
+  "spine_user_mr": {
+    "folder": "wu_jiang_ur",
+    "clips": [
+      "hero_user_wu_jiang1.opus",
+      "hero_user_wu_jiang2.opus",
+      "hero_user_wu_jiang3.opus",
+      "hero_user_wu_jiang4.opus"
+    ]
+  },
+  "spine_user_cshs": {
+    "folder": "wu_jiang_ur",
+    "clips": [
+      "hero_user_wu_jiang1.opus",
+      "hero_user_wu_jiang2.opus",
+      "hero_user_wu_jiang3.opus",
+      "hero_user_wu_jiang4.opus"
+    ]
+  },
+  "spine_xwm_cz": {
+    "folder": "xwm",
+    "clips": [
+      "hero_xwm1.opus",
+      "hero_xwm2.opus",
+      "hero_xwm3.opus",
+      "hero_xwm4.opus"
+    ]
+  },
+  "spine_xwm0": {
+    "folder": "xwm",
+    "clips": [
+      "hero_xwm1.opus",
+      "hero_xwm2.opus",
+      "hero_xwm3.opus",
+      "hero_xwm4.opus"
+    ]
+  },
+  "spine_xwm1": {
+    "folder": "xwm",
+    "clips": [
+      "hero_xwm1.opus",
+      "hero_xwm2.opus",
+      "hero_xwm3.opus",
+      "hero_xwm4.opus"
+    ]
+  },
+  "spine_xwm2": {
+    "folder": "xwm",
+    "clips": [
+      "hero_xwm1.opus",
+      "hero_xwm2.opus",
+      "hero_xwm3.opus",
+      "hero_xwm4.opus"
+    ]
+  },
+  "spine_y_cz": {
+    "folder": "y",
+    "clips": [
+      "hero_y1.opus",
+      "hero_y2.opus",
+      "hero_y3.opus",
+      "hero_y4.opus"
+    ]
+  },
+  "spine_y0": {
+    "folder": "y",
+    "clips": [
+      "hero_y1.opus",
+      "hero_y2.opus",
+      "hero_y3.opus",
+      "hero_y4.opus"
+    ]
+  },
+  "spine_y1": {
+    "folder": "y",
+    "clips": [
+      "hero_y1.opus",
+      "hero_y2.opus",
+      "hero_y3.opus",
+      "hero_y4.opus"
+    ]
+  },
+  "spine_y2": {
+    "folder": "y",
+    "clips": [
+      "hero_y1.opus",
+      "hero_y2.opus",
+      "hero_y3.opus",
+      "hero_y4.opus"
+    ]
+  },
+  "spine_yd_cz": {
+    "folder": "yd",
+    "clips": [
+      "hero_yd1.opus",
+      "hero_yd2.opus",
+      "hero_yd3.opus",
+      "hero_yd4.opus"
+    ]
+  },
+  "spine_yd0": {
+    "folder": "yd",
+    "clips": [
+      "hero_yd1.opus",
+      "hero_yd2.opus",
+      "hero_yd3.opus",
+      "hero_yd4.opus"
+    ]
+  },
+  "spine_yd1": {
+    "folder": "yd",
+    "clips": [
+      "hero_yd1.opus",
+      "hero_yd2.opus",
+      "hero_yd3.opus",
+      "hero_yd4.opus"
+    ]
+  },
+  "spine_yd2": {
+    "folder": "yd",
+    "clips": [
+      "hero_yd1.opus",
+      "hero_yd2.opus",
+      "hero_yd3.opus",
+      "hero_yd4.opus"
+    ]
+  },
+  "spine_yd_yz1": {
+    "folder": "yd",
+    "clips": [
+      "hero_yd1.opus",
+      "hero_yd2.opus",
+      "hero_yd3.opus",
+      "hero_yd4.opus"
+    ]
+  },
+  "spine_ydn0": {
+    "folder": "ydn_ur",
+    "clips": [
+      "hero_ydn_ur1.opus",
+      "hero_ydn_ur2.opus",
+      "hero_ydn_ur3.opus",
+      "hero_ydn_ur4.opus"
+    ]
+  },
+  "spine_ydn_hs": {
+    "folder": "ydn_ur",
+    "clips": [
+      "hero_ydn_ur1.opus",
+      "hero_ydn_ur2.opus",
+      "hero_ydn_ur3.opus",
+      "hero_ydn_ur4.opus"
+    ]
+  },
+  "spine_ydn_np": {
+    "folder": "ydn_ur",
+    "clips": [
+      "hero_ydn_ur1.opus",
+      "hero_ydn_ur2.opus",
+      "hero_ydn_ur3.opus",
+      "hero_ydn_ur4.opus"
+    ]
+  },
+  "spine_ydn_ur": {
+    "folder": "ydn_ur",
+    "clips": [
+      "hero_ydn_ur1.opus",
+      "hero_ydn_ur2.opus",
+      "hero_ydn_ur3.opus",
+      "hero_ydn_ur4.opus"
+    ]
+  },
+  "spine_ydn_ur_plus": {
+    "folder": "ydn_ur",
+    "clips": [
+      "hero_ydn_ur1.opus",
+      "hero_ydn_ur2.opus",
+      "hero_ydn_ur3.opus",
+      "hero_ydn_ur4.opus"
+    ]
+  },
+  "spine_ydn_mr": {
+    "folder": "ydn_ur",
+    "clips": [
+      "hero_ydn_ur1.opus",
+      "hero_ydn_ur2.opus",
+      "hero_ydn_ur3.opus",
+      "hero_ydn_ur4.opus"
+    ]
+  },
+  "spine_ydn_cshs": {
+    "folder": "ydn_ur",
+    "clips": [
+      "hero_ydn_ur1.opus",
+      "hero_ydn_ur2.opus",
+      "hero_ydn_ur3.opus",
+      "hero_ydn_ur4.opus"
+    ]
+  },
+  "spine_yh0": {
+    "folder": "yh",
+    "clips": [
+      "hero_yh1.opus",
+      "hero_yh2.opus",
+      "hero_yh3.opus",
+      "hero_yh4.opus"
+    ]
+  },
+  "spine_ykls0": {
+    "folder": "ykls_ur",
+    "clips": [
+      "hero_ykls1.opus",
+      "hero_ykls2.opus",
+      "hero_ykls3.opus",
+      "hero_ykls4.opus"
+    ]
+  },
+  "spine_ykls1": {
+    "folder": "ykls_ur",
+    "clips": [
+      "hero_ykls1.opus",
+      "hero_ykls2.opus",
+      "hero_ykls3.opus",
+      "hero_ykls4.opus"
+    ]
+  },
+  "spine_ykls2": {
+    "folder": "ykls_ur",
+    "clips": [
+      "hero_ykls1.opus",
+      "hero_ykls2.opus",
+      "hero_ykls3.opus",
+      "hero_ykls4.opus"
+    ]
+  },
+  "spine_ykls_yz1": {
+    "folder": "ykls_ur",
+    "clips": [
+      "hero_ykls1.opus",
+      "hero_ykls2.opus",
+      "hero_ykls3.opus",
+      "hero_ykls4.opus"
+    ]
+  },
+  "spine_ykls_hs": {
+    "folder": "ykls_ur",
+    "clips": [
+      "hero_ykls1.opus",
+      "hero_ykls2.opus",
+      "hero_ykls3.opus",
+      "hero_ykls4.opus"
+    ]
+  },
+  "spine_ykls_np": {
+    "folder": "ykls_ur",
+    "clips": [
+      "hero_ykls1.opus",
+      "hero_ykls2.opus",
+      "hero_ykls3.opus",
+      "hero_ykls4.opus"
+    ]
+  },
+  "spine_ykls_bdmy": {
+    "folder": "ykls_ur",
+    "clips": [
+      "hero_ykls1.opus",
+      "hero_ykls2.opus",
+      "hero_ykls3.opus",
+      "hero_ykls4.opus"
+    ]
+  },
+  "spine_ykls_ur": {
+    "folder": "ykls_ur",
+    "clips": [
+      "hero_ykls1.opus",
+      "hero_ykls2.opus",
+      "hero_ykls3.opus",
+      "hero_ykls4.opus"
+    ]
+  },
+  "spine_ykls_ur_plus": {
+    "folder": "ykls_ur",
+    "clips": [
+      "hero_ykls1.opus",
+      "hero_ykls2.opus",
+      "hero_ykls3.opus",
+      "hero_ykls4.opus"
+    ]
+  },
+  "spine_ykls_mr": {
+    "folder": "ykls_ur",
+    "clips": [
+      "hero_ykls1.opus",
+      "hero_ykls2.opus",
+      "hero_ykls3.opus",
+      "hero_ykls4.opus"
+    ]
+  },
+  "spine_ykls_cshs": {
+    "folder": "ykls_ur",
+    "clips": [
+      "hero_ykls1.opus",
+      "hero_ykls2.opus",
+      "hero_ykls3.opus",
+      "hero_ykls4.opus"
+    ]
+  },
+  "spine_ywj0": {
+    "folder": "ywj_ur",
+    "clips": [
+      "hero_ywj1.opus",
+      "hero_ywj2.opus",
+      "hero_ywj3.opus",
+      "hero_ywj4.opus"
+    ]
+  },
+  "spine_ywj_hs": {
+    "folder": "ywj_ur",
+    "clips": [
+      "hero_ywj1.opus",
+      "hero_ywj2.opus",
+      "hero_ywj3.opus",
+      "hero_ywj4.opus"
+    ]
+  },
+  "spine_ywj_ur": {
+    "folder": "ywj_ur",
+    "clips": [
+      "hero_ywj1.opus",
+      "hero_ywj2.opus",
+      "hero_ywj3.opus",
+      "hero_ywj4.opus"
+    ]
+  },
+  "spine_ywj_ur_plus": {
+    "folder": "ywj_ur",
+    "clips": [
+      "hero_ywj1.opus",
+      "hero_ywj2.opus",
+      "hero_ywj3.opus",
+      "hero_ywj4.opus"
+    ]
+  },
+  "spine_ywj_mr": {
+    "folder": "ywj_ur",
+    "clips": [
+      "hero_ywj1.opus",
+      "hero_ywj2.opus",
+      "hero_ywj3.opus",
+      "hero_ywj4.opus"
+    ]
+  },
+  "spine_ywj_cshs": {
+    "folder": "ywj_ur",
+    "clips": [
+      "hero_ywj1.opus",
+      "hero_ywj2.opus",
+      "hero_ywj3.opus",
+      "hero_ywj4.opus"
+    ]
+  },
+  "spine_yxs_cz": {
+    "folder": "yxs",
+    "clips": [
+      "hero_yxs1.opus",
+      "hero_yxs2.opus",
+      "hero_yxs3.opus",
+      "hero_yxs4.opus"
+    ]
+  },
+  "spine_yxs0": {
+    "folder": "yxs",
+    "clips": [
+      "hero_yxs1.opus",
+      "hero_yxs2.opus",
+      "hero_yxs3.opus",
+      "hero_yxs4.opus"
+    ]
+  },
+  "spine_yxs1": {
+    "folder": "yxs",
+    "clips": [
+      "hero_yxs1.opus",
+      "hero_yxs2.opus",
+      "hero_yxs3.opus",
+      "hero_yxs4.opus"
+    ]
+  },
+  "spine_yxs2": {
+    "folder": "yxs",
+    "clips": [
+      "hero_yxs1.opus",
+      "hero_yxs2.opus",
+      "hero_yxs3.opus",
+      "hero_yxs4.opus"
+    ]
+  },
+  "spine_yxnm_cz": {
+    "folder": "yyjz",
+    "clips": [
+      "hero_yyjz1.opus",
+      "hero_yyjz2.opus",
+      "hero_yyjz3.opus",
+      "hero_yyjz4.opus"
+    ]
+  },
+  "spine_yxnm0": {
+    "folder": "yyjz",
+    "clips": [
+      "hero_yyjz1.opus",
+      "hero_yyjz2.opus",
+      "hero_yyjz3.opus",
+      "hero_yyjz4.opus"
+    ]
+  },
+  "spine_yxnm1": {
+    "folder": "yyjz",
+    "clips": [
+      "hero_yyjz1.opus",
+      "hero_yyjz2.opus",
+      "hero_yyjz3.opus",
+      "hero_yyjz4.opus"
+    ]
+  },
+  "spine_yxnm2": {
+    "folder": "yyjz",
+    "clips": [
+      "hero_yyjz1.opus",
+      "hero_yyjz2.opus",
+      "hero_yyjz3.opus",
+      "hero_yyjz4.opus"
+    ]
+  },
+  "spine_yzxnks": {
+    "folder": "yzxnks",
+    "clips": [
+      "hero_yzxnks1.opus",
+      "hero_yzxnks2.opus",
+      "hero_yzxnks3.opus",
+      "hero_yzxnks4.opus"
+    ]
+  },
+  "spine_yzxnks_cshs": {
+    "folder": "yzxnks",
+    "clips": [
+      "hero_yzxnks1.opus",
+      "hero_yzxnks2.opus",
+      "hero_yzxnks3.opus",
+      "hero_yzxnks4.opus"
+    ]
+  },
+  "spine_yzxnks_qyfr": {
+    "folder": "yzxnks",
+    "clips": [
+      "hero_yzxnks1.opus",
+      "hero_yzxnks2.opus",
+      "hero_yzxnks3.opus",
+      "hero_yzxnks4.opus"
+    ]
+  },
+  "spine_zrnz0": {
+    "folder": "zrnz_ur",
+    "clips": [
+      "hero_zrnz_ur1.opus",
+      "hero_zrnz_ur2.opus",
+      "hero_zrnz_ur3.opus",
+      "hero_zrnz_ur4.opus"
+    ]
+  },
+  "spine_zrnz1": {
+    "folder": "zrnz_ur",
+    "clips": [
+      "hero_zrnz_ur1.opus",
+      "hero_zrnz_ur2.opus",
+      "hero_zrnz_ur3.opus",
+      "hero_zrnz_ur4.opus"
+    ]
+  },
+  "spine_zrnz_ys1": {
+    "folder": "zrnz_ur",
+    "clips": [
+      "hero_zrnz_ur1.opus",
+      "hero_zrnz_ur2.opus",
+      "hero_zrnz_ur3.opus",
+      "hero_zrnz_ur4.opus"
+    ]
+  },
+  "spine_zrnz_np": {
+    "folder": "zrnz_ur",
+    "clips": [
+      "hero_zrnz_ur1.opus",
+      "hero_zrnz_ur2.opus",
+      "hero_zrnz_ur3.opus",
+      "hero_zrnz_ur4.opus"
+    ]
+  },
+  "spine_zrnz_ur": {
+    "folder": "zrnz_ur",
+    "clips": [
+      "hero_zrnz_ur1.opus",
+      "hero_zrnz_ur2.opus",
+      "hero_zrnz_ur3.opus",
+      "hero_zrnz_ur4.opus"
+    ]
+  },
+  "spine_zrnz_ur_plus": {
+    "folder": "zrnz_ur",
+    "clips": [
+      "hero_zrnz_ur1.opus",
+      "hero_zrnz_ur2.opus",
+      "hero_zrnz_ur3.opus",
+      "hero_zrnz_ur4.opus"
+    ]
+  },
+  "spine_zrnz_mr": {
+    "folder": "zrnz_ur",
+    "clips": [
+      "hero_zrnz_ur1.opus",
+      "hero_zrnz_ur2.opus",
+      "hero_zrnz_ur3.opus",
+      "hero_zrnz_ur4.opus"
+    ]
+  },
+  "spine_zrnz_cshs": {
+    "folder": "zrnz_ur",
+    "clips": [
+      "hero_zrnz_ur1.opus",
+      "hero_zrnz_ur2.opus",
+      "hero_zrnz_ur3.opus",
+      "hero_zrnz_ur4.opus"
+    ]
+  },
+  "spine_zrnz_bdmy": {
+    "folder": "zrnz_ur",
+    "clips": [
+      "hero_zrnz_ur1.opus",
+      "hero_zrnz_ur2.opus",
+      "hero_zrnz_ur3.opus",
+      "hero_zrnz_ur4.opus"
+    ]
+  },
+  "spine_zs0": {
+    "folder": "zs_ur",
+    "clips": [
+      "hero_zs_ur1.opus",
+      "hero_zs_ur2.opus",
+      "hero_zs_ur3.opus",
+      "hero_zs_ur4.opus"
+    ]
+  },
+  "spine_zs_hs": {
+    "folder": "zs_ur",
+    "clips": [
+      "hero_zs_ur1.opus",
+      "hero_zs_ur2.opus",
+      "hero_zs_ur3.opus",
+      "hero_zs_ur4.opus"
+    ]
+  },
+  "spine_zs_ur": {
+    "folder": "zs_ur",
+    "clips": [
+      "hero_zs_ur1.opus",
+      "hero_zs_ur2.opus",
+      "hero_zs_ur3.opus",
+      "hero_zs_ur4.opus"
+    ]
+  },
+  "spine_zs_ur_plus": {
+    "folder": "zs_ur",
+    "clips": [
+      "hero_zs_ur1.opus",
+      "hero_zs_ur2.opus",
+      "hero_zs_ur3.opus",
+      "hero_zs_ur4.opus"
+    ]
+  },
+  "spine_zs_mr": {
+    "folder": "zs_ur",
+    "clips": [
+      "hero_zs_ur1.opus",
+      "hero_zs_ur2.opus",
+      "hero_zs_ur3.opus",
+      "hero_zs_ur4.opus"
+    ]
+  },
+  "spine_zs_cshs": {
+    "folder": "zs_ur",
+    "clips": [
+      "hero_zs_ur1.opus",
+      "hero_zs_ur2.opus",
+      "hero_zs_ur3.opus",
+      "hero_zs_ur4.opus"
+    ]
+  }
+}

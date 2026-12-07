@@ -1,0 +1,8 @@
+* text=auto eol=lf
+# Windows 批处理必须保持 CRLF + GBK 原字节，不能被 eol=lf 转换
+*.bat -text
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.skel binary
