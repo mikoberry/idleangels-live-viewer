@@ -10,7 +10,6 @@ dist/
 
 # 本地文档，不入库（文件保留在工作区）
 docs/
-README*.md
 
 # 本地辅助文件（只在本地用，不入库）
 scripts/_audit.mjs
