@@ -118,6 +118,17 @@ function attach(server) {
     res.end()
   })
 
+  // 版本元数据：dev/preview 直接读本地 .deploy-release.json。
+  // 否则 Vite 的 SPA fallback 会返回 index.html，前端按 content-type 守卫把它丢掉。
+  server.middlewares.use('/release.json', (req, res, next) => {
+    if (req.method !== 'GET') return next()
+    const releasePath = path.join(projectRoot, '.deploy-release.json')
+    if (!fs.existsSync(releasePath)) return next()
+    res.setHeader('Content-Type', 'application/json; charset=utf-8')
+    res.setHeader('Cache-Control', 'no-store')
+    res.end(fs.readFileSync(releasePath))
+  })
+
   // 头像：/avatar/face/<file>.webp、/avatar/hero/<file>.webp → 2_人物头像/webp_128。
   // 老数据源没有头像目录，不挂载；前端取不到时静默不显示缩略图。
   server.middlewares.use('/avatar', async (req, res, next) => {

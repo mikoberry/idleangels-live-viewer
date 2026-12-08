@@ -214,6 +214,7 @@ button, input, select { font: inherit; }
 }
 
 .list-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 16px 0 8px; color: var(--muted); font-size: 12px; }
+.counts .count-version { padding: 3px 9px; border-color: var(--accent-line); background: var(--accent-soft); color: var(--accent); font-variant-numeric: tabular-nums; cursor: help; }
 .merge-toggle { display: flex; align-items: center; gap: 5px; color: var(--muted); font-size: 11px; white-space: nowrap; cursor: pointer; }
 .merge-toggle input { width: 13px; height: 13px; margin: 0; accent-color: var(--accent); cursor: pointer; }
 .item-pair, .item-kind { flex: none; color: var(--accent); }
@@ -230,6 +231,8 @@ button, input, select { font: inherit; }
 }
 .list-item:hover { background: var(--surface-2); }
 .list-item.selected { border-color: var(--accent); background: var(--accent-soft); }
+/* 新资源整行加左侧强调条；selected 的边框/背景仍可覆盖，强调条保留 */
+.list-item.is-new { border-color: rgb(var(--accent-rgb) / 0.5); box-shadow: inset 3px 0 0 var(--accent); }
 .item-pick {
   display: flex;
   flex: 1;
@@ -256,6 +259,22 @@ button, input, select { font: inherit; }
 .item-text { display: flex; flex: 1; flex-direction: column; align-items: flex-start; min-width: 0; }
 .item-name { display: block; font-size: 15px; font-weight: 600; line-height: 1.3; word-break: break-word; }
 .item-id { margin-left: 5px; color: var(--muted); font-size: 10px; font-weight: 400; white-space: nowrap; }
+/* 新资源徽章：放在名称行，实心高对比，避免和文件大小小字混在一起 */
+.item-new {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  margin-left: 7px;
+  padding: 2px 6px;
+  border-radius: 5px;
+  background: var(--accent);
+  color: var(--bg);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  line-height: 1.5;
+  vertical-align: 1px;
+}
 .item-meta { display: flex; gap: 6px; width: 100%; margin-top: 4px; color: var(--muted); font-size: 11px; }
 .item-size { overflow: hidden; color: var(--muted); text-overflow: ellipsis; white-space: nowrap; }
 .item-size:not(:first-child)::before { margin-right: 6px; color: var(--muted); content: "·"; }

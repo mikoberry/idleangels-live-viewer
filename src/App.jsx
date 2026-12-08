@@ -154,6 +154,7 @@ export default function App() {
   const lang = useLang()
   const [models, setModels] = useState([])
   const [backgrounds, setBackgrounds] = useState([])
+  const [release, setRelease] = useState(null)
   const [localModels, setLocalModels] = useState([])
   const [localBackgrounds, setLocalBackgrounds] = useState([])
   const [importing, setImporting] = useState(false)
@@ -191,6 +192,14 @@ export default function App() {
   const [metaReady, setMetaReady] = useState(0)
   useEffect(() => {
     loadBundleMeta().then(() => setMetaReady((n) => n + 1))
+  }, [])
+
+  // release.json 可选：没有它时前端降级为不显示版本与新标签。
+  useEffect(() => {
+    fetch(`${BASE_URL}release.json`, { cache: 'no-store' })
+      .then((response) => (response.ok && (response.headers.get('content-type') || '').includes('json') ? response.json() : null))
+      .then((data) => { if (data && typeof data === 'object') setRelease(data) })
+      .catch(() => {})
   }, [])
 
   useEffect(() => {
@@ -350,10 +359,16 @@ export default function App() {
     })
   }, [allModels, query, lang])
 
-  const viewItems = useMemo(
-    () => buildViewItems(filtered, mergePairs),
-    [filtered, mergePairs],
-  )
+  const viewItems = useMemo(() => {
+    const items = buildViewItems(filtered, mergePairs)
+    const newIds = new Set(release?.newIds || [])
+    if (!newIds.size) return items
+    for (const item of items) {
+      item.isNew = newIds.has(item.model.id) || (item.mate && newIds.has(item.mate.id))
+    }
+    // 新资源置顶，组内保持原顺序（稳定排序）。
+    return [...items.filter((item) => item.isNew), ...items.filter((item) => !item.isNew)]
+  }, [filtered, mergePairs, release])
   const pairMap = useMemo(() => {
     const map = new Map()
     for (const model of allModels) {
@@ -423,6 +438,7 @@ export default function App() {
           </div>
           <div className="counts">
             {localModels.length > 0 && <span>{t('app.dropped', { n: localModels.length })}</span>}
+            {release?.version && <span className="count-version" title={t('app.versionTip')}>{t('app.version', { v: release.version })}</span>}
             <span className="search-tip" tabIndex={0}>
               <span className="search-tip-icon" aria-hidden="true">?</span>
               <span className="search-tip-pop" role="tooltip">{t('search.tip')}</span>
@@ -477,7 +493,7 @@ export default function App() {
             return (
               <div
                 key={entry.key}
-                className={'list-item' + (isSelected ? ' selected' : '')}
+                className={'list-item' + (entry.isNew ? ' is-new' : '') + (isSelected ? ' selected' : '')}
               >
                 <button
                   className="item-pick"
@@ -489,9 +505,10 @@ export default function App() {
                     return avatar ? <img className="item-avatar" src={avatar} alt="" loading="lazy" /> : null
                   })()}
                   <span className="item-text">
-                    <span className="item-name">
+                      <span className="item-name">
                       {displayName(model)}
                       <span className="item-id">({shortIdOf(model)})</span>
+                      {entry.isNew && <span className="item-new">{t('list.new')}</span>}
                     </span>
                     <span className="item-meta">
                       {entry.mate
